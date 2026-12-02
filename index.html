@@ -3,33 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nguyễn Đức Duy — Business Analyst &amp; QA/Tester Portfolio</title>
-  <meta name="description" content="Hồ sơ năng lực, dự án thực tế (Biometric ETL, Vietnam Travel Planner PWA) và chứng chỉ xác thực của Nguyễn Đức Duy — Thực tập sinh Business Analyst & QA/Tester." />
+  <title>Nguyễn Đức Duy — QA/Tester &amp; Business Analyst Portfolio</title>
+  <meta name="description" content="Hồ sơ dự án, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực của Nguyễn Đức Duy — Thực tập sinh QA/Tester & Business Analyst." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #F8FAFC;
       --surface: #FFFFFF;
       --surface-alt: #F1F5F9;
+      --dark: #0F172A;
+      --dark-card: #1E293B;
       --ink: #0F172A;
       --ink-body: #334155;
       --ink-muted: #64748B;
-      --navy: #1E3A8A;
-      --blue: #2563EB;
-      --blue-soft: #EFF6FF;
-      --blue-border: #BFDBFE;
+      --cobalt: #2563EB;
+      --cobalt-hover: #1D4ED8;
+      --cobalt-soft: #EFF6FF;
+      --cobalt-border: #BFDBFE;
       --emerald: #059669;
       --emerald-soft: #ECFDF5;
       --emerald-border: #A7F3D0;
-      --amber: #D97706;
-      --amber-soft: #FFFBEB;
       --border: #E2E8F0;
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
-      --shadow-lg: 0 20px 40px -12px rgba(30, 58, 138, 0.14);
-      --radius: 14px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.08);
     }
 
     * {
@@ -46,8 +44,9 @@
       font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.62;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
     a {
@@ -55,124 +54,120 @@
       text-decoration: none;
     }
 
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
     .container {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 18px;
     }
 
-    /* STICKY NAVBAR */
+    /* ================= SLIM STICKY NAVBAR ================= */
     .navbar {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      color: #F8FAFC;
     }
 
     .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 64px;
-      gap: 12px;
+      height: 52px;
+      gap: 10px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1rem;
-      color: var(--navy);
-      letter-spacing: -0.01em;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #F8FAFC;
+      white-space: nowrap;
     }
 
     .brand img {
-      width: 34px;
-      height: 34px;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid var(--navy);
+      border: 1.5px solid var(--cobalt);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
-      font-size: 0.9rem;
+      gap: 18px;
+      font-size: 0.84rem;
       font-weight: 600;
-      color: var(--ink-body);
+      color: #CBD5E1;
     }
 
     .nav-links a:hover {
-      color: var(--blue);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      color: #FFFFFF;
     }
 
     .lang-switch {
       display: inline-flex;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.25);
       border-radius: 999px;
-      padding: 3px;
+      padding: 2.5px;
+      flex-shrink: 0;
     }
 
     .lang-btn {
       border: none;
       background: transparent;
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
-      font-family: inherit;
-      font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
       font-weight: 700;
-      color: var(--ink-muted);
+      color: #94A3B8;
       cursor: pointer;
-      transition: all 0.18s ease;
+      transition: all 0.15s ease;
     }
 
     .lang-btn.active {
-      background: var(--navy);
+      background: var(--cobalt);
       color: #FFFFFF;
-      box-shadow: 0 1px 3px rgba(30, 58, 138, 0.25);
     }
 
-    /* HERO */
+    /* ================= DARK TECH HERO (#0F172A + DOT GRID) ================= */
     .hero {
-      position: relative;
-      padding: 48px 0 36px;
-      background:
-        radial-gradient(circle at 85% 12%, rgba(37, 99, 235, 0.08), transparent 42%),
-        radial-gradient(circle at 10% 80%, rgba(5, 150, 105, 0.06), transparent 38%),
-        linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
-      border-bottom: 1px solid var(--border);
+      background-color: var(--dark);
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(37, 99, 235, 0.22), transparent 44%),
+        radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+      background-size: auto, 22px 22px;
+      color: #F8FAFC;
+      padding: 32px 0 34px;
+      border-bottom: 1px solid #1E293B;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 36px;
+      grid-template-columns: 148px 1fr;
+      gap: 26px;
       align-items: center;
     }
 
-    .avatar-card {
-      text-align: center;
-    }
-
     .avatar-ring {
-      width: 188px;
-      height: 188px;
-      margin: 0 auto 12px;
-      padding: 5px;
+      width: 144px;
+      height: 144px;
+      padding: 4px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--navy), var(--blue), #0EA5E9);
-      box-shadow: var(--shadow-lg);
+      background: linear-gradient(135deg, var(--cobalt), #38BDF8);
+      box-shadow: 0 14px 32px rgba(37, 99, 235, 0.28);
+      margin: 0 auto;
     }
 
     .avatar-ring img {
@@ -180,222 +175,209 @@
       height: 100%;
       border-radius: 50%;
       object-fit: cover;
-      border: 4px solid #FFFFFF;
-      background: #FFFFFF;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--emerald-soft);
-      border: 1px solid var(--emerald-border);
-      color: var(--emerald);
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
-    }
-
-    .hero-eyebrow {
-      display: inline-block;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--blue);
-      background: var(--blue-soft);
-      border: 1px solid var(--blue-border);
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 10px;
+      border: 3px solid var(--dark);
+      display: block;
     }
 
     .hero h1 {
-      font-size: clamp(1.85rem, 3.5vw, 2.55rem);
+      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
       font-weight: 800;
-      color: var(--ink);
+      color: #F8FAFC;
       letter-spacing: -0.02em;
       line-height: 1.15;
-      margin-bottom: 6px;
     }
 
     .hero-role {
-      font-size: 1.12rem;
+      font-size: 0.98rem;
       font-weight: 700;
-      color: var(--navy);
-      margin-bottom: 14px;
+      color: #60A5FA;
+      margin: 4px 0 10px;
     }
 
     .hero-bio {
-      font-size: 0.98rem;
-      color: var(--ink-body);
-      margin-bottom: 16px;
-      max-width: 760px;
+      font-size: 0.91rem;
+      color: #CBD5E1;
+      max-width: 720px;
+      margin-bottom: 14px;
+      line-height: 1.58;
     }
 
-    .meta-chips {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .meta-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.83rem;
-      font-weight: 500;
-      color: var(--ink-body);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 5px 11px;
-      border-radius: 8px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      margin-bottom: 12px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      font-size: 0.87rem;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 0.82rem;
       font-weight: 700;
-      transition: all 0.18s ease;
       cursor: pointer;
       border: 1px solid transparent;
+      transition: all 0.16s ease;
+      white-space: nowrap;
     }
 
-    .btn-primary {
-      background: var(--navy);
+    .btn-cobalt {
+      background: var(--cobalt);
       color: #FFFFFF;
-      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.22);
     }
 
-    .btn-primary:hover {
-      background: #172E6E;
+    .btn-cobalt:hover {
+      background: var(--cobalt-hover);
       transform: translateY(-1px);
     }
 
-    .btn-outline {
+    .btn-dark-ghost {
+      background: rgba(30, 41, 59, 0.85);
+      color: #F8FAFC;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+
+    .btn-dark-ghost:hover {
+      border-color: #60A5FA;
+      color: #FFFFFF;
+    }
+
+    .btn-light-outline {
       background: #FFFFFF;
       color: var(--ink);
       border-color: var(--border);
-      box-shadow: var(--shadow-sm);
     }
 
-    .btn-outline:hover {
-      border-color: var(--blue);
-      color: var(--blue);
-      transform: translateY(-1px);
+    .btn-light-outline:hover {
+      border-color: var(--cobalt);
+      color: var(--cobalt);
     }
 
-    .btn-soft {
-      background: var(--blue-soft);
-      color: var(--navy);
-      border-color: var(--blue-border);
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
     }
 
-    .btn-soft:hover {
-      background: #DBEAFE;
+    .copy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(30, 41, 59, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      color: #E2E8F0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
     }
 
-    /* KPI BAR */
+    .copy-pill:hover {
+      border-color: #60A5FA;
+    }
+
+    .copy-tag {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      background: rgba(37, 99, 235, 0.28);
+      color: #93C5FD;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .copy-tag.copied {
+      background: rgba(5, 150, 105, 0.35);
+      color: #6EE7B7;
+    }
+
+    /* ================= KPI STRIP ================= */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 30px;
+      gap: 10px;
+      margin-top: 22px;
     }
 
     .kpi-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--navy);
-      border-radius: 12px;
-      padding: 16px 18px;
-      box-shadow: var(--shadow-sm);
+      background: rgba(30, 41, 59, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-top: 2.5px solid var(--cobalt);
+      border-radius: 10px;
+      padding: 12px 14px;
     }
 
     .kpi-num {
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--navy);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #FFFFFF;
       line-height: 1.15;
-      margin-bottom: 4px;
     }
 
     .kpi-label {
-      font-size: 0.83rem;
-      color: var(--ink-body);
-      font-weight: 600;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: #E2E8F0;
+      margin-top: 3px;
     }
 
     .kpi-sub {
-      font-size: 0.76rem;
-      color: var(--ink-muted);
+      font-size: 0.72rem;
+      color: #94A3B8;
       margin-top: 2px;
     }
 
-    /* SECTIONS */
+    /* ================= LIGHT CONTENT SECTIONS ================= */
     .section {
-      padding: 52px 0;
+      padding: 34px 0;
       border-bottom: 1px solid var(--border);
     }
 
-    .section-alt {
+    .section-white {
       background: #FFFFFF;
     }
 
     .section-head {
-      margin-bottom: 28px;
-    }
-
-    .section-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--blue);
-      margin-bottom: 6px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 8px;
     }
 
     .section-head h2 {
-      font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+      font-size: clamp(1.28rem, 2.4vw, 1.62rem);
       font-weight: 800;
       color: var(--ink);
       letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 9px;
     }
 
-    .section-head p {
-      color: var(--ink-muted);
-      font-size: 0.95rem;
-      margin-top: 6px;
-      max-width: 720px;
+    .h-accent {
+      width: 4px;
+      height: 22px;
+      background: var(--cobalt);
+      border-radius: 2px;
+      flex-shrink: 0;
     }
 
-    /* PROJECT CASE STUDY CARDS */
-    .project-showcase {
+    /* ================= PROJECT CARDS ================= */
+    .project-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-      margin-bottom: 28px;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
       box-shadow: var(--shadow-md);
     }
 
@@ -404,411 +386,476 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 14px;
-      margin-bottom: 16px;
-      padding-bottom: 16px;
+      gap: 12px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
+      margin-bottom: 12px;
     }
 
-    .proj-badge-row {
+    .proj-badges {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
-    .tag-pill {
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--blue-soft);
-      color: var(--navy);
-      border: 1px solid var(--blue-border);
+    .badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2.5px 8px;
+      border-radius: 5px;
+      background: var(--surface-alt);
+      color: var(--ink-body);
+      border: 1px solid var(--border);
     }
 
-    .tag-pill.green {
+    .badge-pass {
       background: var(--emerald-soft);
       color: var(--emerald);
       border-color: var(--emerald-border);
     }
 
+    .badge-tech {
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      border-color: var(--cobalt-border);
+    }
+
     .proj-top h3 {
-      font-size: 1.35rem;
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--ink);
+      line-height: 1.28;
     }
 
     .proj-role {
-      font-size: 0.88rem;
+      font-size: 0.82rem;
       color: var(--ink-muted);
       font-weight: 600;
-      margin-top: 3px;
+      margin-top: 2px;
     }
 
     .proj-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
 
-    .plain-explain {
-      background: #F8FAFC;
-      border-left: 4px solid var(--blue);
-      padding: 14px 18px;
-      border-radius: 0 10px 10px 0;
-      margin-bottom: 20px;
-      font-size: 0.94rem;
+    .proj-summary {
+      font-size: 0.9rem;
       color: var(--ink-body);
+      margin-bottom: 14px;
+      line-height: 1.55;
     }
 
-    .plain-explain strong {
-      color: var(--ink);
+    /* HORIZONTAL SCROLL-SNAP CAROUSEL */
+    .carousel-wrap {
+      margin-bottom: 16px;
     }
 
-    .proj-gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    .carousel-track {
+      display: flex;
       gap: 12px;
-      margin-bottom: 22px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
     }
 
-    .shot-card {
+    .carousel-track::-webkit-scrollbar {
+      height: 5px;
+    }
+
+    .carousel-track::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
+    }
+
+    .shot-slide {
+      flex: 0 0 calc((100% - 24px) / 3);
+      scroll-snap-align: start;
       border: 1px solid var(--border);
       border-radius: 10px;
       overflow: hidden;
       background: var(--surface-alt);
+      position: relative;
       cursor: zoom-in;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .shot-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
+    .shot-slide.single-wide {
+      flex: 0 0 100%;
+      max-width: 680px;
     }
 
-    .shot-card img {
+    .shot-slide img {
       width: 100%;
-      height: 168px;
+      height: 165px;
       object-fit: cover;
       object-position: top;
       display: block;
     }
 
-    .shot-cap {
-      padding: 8px 12px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ink-body);
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
+    .shot-slide.single-wide img {
+      height: 210px;
     }
 
+    .shot-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-body);
+    }
+
+    .zoom-chip {
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: var(--cobalt);
+      background: var(--cobalt-soft);
+      padding: 2px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .carousel-dots {
+      display: none;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .c-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #CBD5E1;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .c-dot.active {
+      width: 18px;
+      border-radius: 999px;
+      background: var(--cobalt);
+    }
+
+    /* QA & BA PILLARS */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
+      gap: 12px;
     }
 
     .pillar-box {
-      background: #F8FAFC;
+      background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
+      border-radius: 10px;
+      padding: 14px 16px;
     }
 
     .pillar-box h4 {
-      font-size: 0.96rem;
+      font-size: 0.9rem;
       font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 10px;
+      color: var(--ink);
+      margin-bottom: 8px;
       display: flex;
       align-items: center;
-      gap: 8px;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .pillar-box h4 a {
+      font-size: 0.74rem;
+      color: var(--cobalt);
+      font-weight: 700;
     }
 
     .pillar-box ul {
-      padding-left: 18px;
-      font-size: 0.88rem;
+      padding-left: 16px;
+      font-size: 0.84rem;
       color: var(--ink-body);
+      line-height: 1.5;
     }
 
     .pillar-box li {
-      margin-bottom: 7px;
+      margin-bottom: 5px;
     }
 
     .pillar-box li:last-child {
       margin-bottom: 0;
     }
 
-    /* MINI REPOS */
-    .mini-repos {
+    /* MINI PROJECTS */
+    .sub-heading {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 22px 0 10px;
+    }
+
+    .mini-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 12px;
+      gap: 12px;
     }
 
     .mini-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
+      border-radius: 10px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 8px;
       box-shadow: var(--shadow-sm);
     }
 
     .mini-card h4 {
-      font-size: 0.96rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--ink);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .mini-card p {
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       color: var(--ink-body);
-      margin-bottom: 12px;
+      line-height: 1.45;
     }
 
     .mini-link {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      color: var(--blue);
+      color: var(--cobalt);
     }
 
-    /* CERTIFICATES GRID */
+    /* ================= CERTIFICATES (COMPACT 3-COL DESKTOP / COMPACT CARD MOBILE) ================= */
     .cert-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
     }
 
     .cert-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 12px;
       overflow: hidden;
-      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .cert-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-sm);
     }
 
     .cert-img-wrap {
       position: relative;
-      background: #F1F5F9;
+      background: var(--surface-alt);
       border-bottom: 1px solid var(--border);
-      padding: 12px;
+      padding: 8px;
       cursor: zoom-in;
     }
 
     .cert-img-wrap img {
       width: 100%;
-      height: 220px;
+      height: 148px;
       object-fit: contain;
       background: #FFFFFF;
-      border-radius: 8px;
+      border-radius: 6px;
       border: 1px solid var(--border);
       display: block;
     }
 
-    .zoom-hint {
+    .cert-zoom-btn {
       position: absolute;
-      right: 20px;
-      bottom: 20px;
-      background: rgba(15, 23, 42, 0.78);
+      right: 14px;
+      bottom: 14px;
+      background: rgba(15, 23, 42, 0.82);
       color: #FFFFFF;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 4px 9px;
-      border-radius: 6px;
-    }
-
-    .cert-body {
-      padding: 18px 20px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .cert-issuer-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 6px;
-      font-size: 0.78rem;
+      font-size: 0.7rem;
       font-weight: 700;
-      color: var(--blue);
-    }
-
-    .cert-date {
-      color: var(--ink-muted);
-      font-weight: 600;
-    }
-
-    .cert-body h3 {
-      font-size: 1.08rem;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 8px;
-    }
-
-    .cert-desc {
-      font-size: 0.87rem;
-      color: var(--ink-body);
-      margin-bottom: 12px;
-    }
-
-    .course-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-bottom: 14px;
-    }
-
-    .course-pill {
-      font-size: 0.73rem;
-      font-weight: 600;
-      background: var(--surface-alt);
-      color: var(--ink-body);
       padding: 3px 8px;
       border-radius: 5px;
     }
 
-    .cert-footer {
+    .cert-body {
+      padding: 12px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .cert-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-      font-size: 0.82rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--cobalt);
+      margin-bottom: 3px;
     }
 
-    .verify-link {
-      display: inline-flex;
+    .cert-date {
+      color: var(--ink-muted);
+    }
+
+    .cert-body h3 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.28;
+      margin-bottom: 5px;
+    }
+
+    .cert-desc {
+      font-size: 0.79rem;
+      color: var(--ink-body);
+      line-height: 1.42;
+    }
+
+    .cert-foot {
+      display: flex;
+      justify-content: space-between;
       align-items: center;
-      gap: 5px;
-      font-weight: 700;
-      color: var(--emerald);
-      background: var(--emerald-soft);
-      border: 1px solid var(--emerald-border);
-      padding: 5px 11px;
-      border-radius: 8px;
-    }
-
-    .verify-link:hover {
-      background: #D1FAE5;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      gap: 6px;
     }
 
     .cert-id {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
+      font-size: 0.69rem;
       color: var(--ink-muted);
     }
 
-    /* TOEIC BANNER */
-    .toeic-banner {
-      margin-top: 18px;
+    .verify-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .verify-btn:hover {
+      background: #D1FAE5;
+    }
+
+    /* ================= COMPACT SKILL CHIPS ROWS ================= */
+    .skills-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .skill-row-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
-      border-radius: 12px;
-      padding: 16px 20px;
+      border-radius: 10px;
+      padding: 13px 16px;
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .skill-row-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .chips-wrap {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      gap: 6px;
     }
 
-    /* SKILLS MATRIX */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .skill-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .skill-card h3 {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 10px;
-    }
-
-    .skill-card ul {
-      padding-left: 17px;
-      font-size: 0.87rem;
+    .chip {
+      font-size: 0.77rem;
+      font-weight: 600;
       color: var(--ink-body);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 6px;
     }
 
-    .skill-card li {
-      margin-bottom: 6px;
+    .chip.mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
     }
 
-    /* FOOTER */
+    /* ================= FOOTER ================= */
     .footer {
-      background: var(--ink);
+      background: var(--dark);
       color: #CBD5E1;
-      padding: 40px 0;
+      padding: 28px 0;
       text-align: center;
     }
 
-    .footer h3 {
-      color: #FFFFFF;
-      font-size: 1.25rem;
-      margin-bottom: 8px;
+    .footer-title {
+      color: #F8FAFC;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 12px;
     }
 
     .footer-links {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 14px;
-      margin: 18px 0;
+      gap: 8px;
+      margin-bottom: 14px;
     }
 
     .footer-links a {
-      background: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 0.86rem;
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: #F8FAFC;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 0.8rem;
       font-weight: 600;
     }
 
     .footer-links a:hover {
-      background: var(--blue);
+      border-color: var(--cobalt);
     }
 
-    /* LIGHTBOX MODAL */
+    .footer-meta {
+      font-size: 0.74rem;
+      color: #94A3B8;
+    }
+
+    /* ================= LIGHTBOX ================= */
     .lightbox {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 999;
-      background: rgba(15, 23, 42, 0.88);
-      backdrop-filter: blur(6px);
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(5px);
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 16px;
     }
 
     .lightbox.open {
@@ -816,7 +863,7 @@
     }
 
     .lightbox-inner {
-      max-width: 960px;
+      max-width: 920px;
       width: 100%;
       text-align: center;
       position: relative;
@@ -824,59 +871,109 @@
 
     .lightbox-inner img {
       max-width: 100%;
-      max-height: 82vh;
-      border-radius: 10px;
+      max-height: 80vh;
+      border-radius: 8px;
       background: #FFFFFF;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
     }
 
     .lightbox-cap {
       color: #F8FAFC;
-      margin-top: 12px;
-      font-size: 0.92rem;
+      margin-top: 10px;
+      font-size: 0.86rem;
       font-weight: 600;
     }
 
     .lightbox-close {
       position: absolute;
-      top: -42px;
+      top: -40px;
       right: 0;
       background: #FFFFFF;
       color: var(--ink);
       border: none;
-      border-radius: 8px;
-      padding: 6px 12px;
+      border-radius: 6px;
+      padding: 5px 11px;
       font-weight: 800;
+      font-size: 0.8rem;
       cursor: pointer;
     }
 
-    @media (max-width: 860px) {
+    /* ================= MOBILE 390px OPTIMIZATIONS ================= */
+    @media (max-width: 900px) {
+      .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .skill-row-card {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 720px) {
       .nav-links {
+        gap: 10px;
+        font-size: 0.76rem;
+      }
+      .brand span {
         display: none;
+      }
+      .hero {
+        padding: 20px 0 22px;
       }
       .hero-grid {
         grid-template-columns: 1fr;
+        gap: 14px;
         text-align: center;
-        gap: 20px;
       }
-      .meta-chips, .cta-row {
+      .avatar-ring {
+        width: 104px;
+        height: 104px;
+      }
+      .hero-bio {
+        font-size: 0.86rem;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-actions, .contact-bar {
         justify-content: center;
       }
       .kpi-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        margin-top: 16px;
       }
-      .pillars-grid, .cert-grid, .skills-grid, .mini-repos {
+      .kpi-card {
+        padding: 10px 11px;
+      }
+      .kpi-num {
+        font-size: 1.12rem;
+      }
+      .section {
+        padding: 24px 0;
+      }
+      .project-card {
+        padding: 15px;
+      }
+      .shot-slide {
+        flex: 0 0 88%;
+      }
+      .shot-slide img {
+        height: 175px;
+      }
+      .carousel-dots {
+        display: flex;
+      }
+      .pillars-grid, .mini-grid, .cert-grid {
         grid-template-columns: 1fr;
       }
-      .project-showcase {
-        padding: 18px;
+      .cert-img-wrap img {
+        height: 132px;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <!-- SLIM STICKY NAV -->
   <nav class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -884,571 +981,527 @@
         <span>Nguyễn Đức Duy</span>
       </a>
       <div class="nav-links">
-        <a href="#about" data-vi="Giới thiệu" data-en="About">Giới thiệu</a>
-        <a href="#projects" data-vi="Dự án thực tế" data-en="Flagship Projects">Dự án thực tế</a>
-        <a href="#certificates" data-vi="Chứng chỉ &amp; Minh chứng" data-en="Verified Certificates">Chứng chỉ &amp; Minh chứng</a>
-        <a href="#skills" data-vi="Kỹ năng BA &amp; QA" data-en="BA &amp; QA Skills">Kỹ năng BA &amp; QA</a>
+        <a href="#projects" data-vi="Dự án" data-en="Projects">Dự án</a>
+        <a href="#certificates" data-vi="Chứng chỉ" data-en="Certificates">Chứng chỉ</a>
+        <a href="#skills" data-vi="Kỹ năng" data-en="Skills">Kỹ năng</a>
       </div>
-      <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
-          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
-        </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">VI</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
       </div>
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- DARK TECH HERO -->
   <header class="hero" id="top">
     <div class="container">
-      <div class="hero-grid" id="about">
-        <div class="avatar-card">
+      <div class="hero-grid">
+        <div>
           <div class="avatar-ring">
-            <img src="assets/avatar.jpg" alt="Ảnh chân dung Nguyễn Đức Duy" />
+            <img src="assets/avatar.jpg" alt="Nguyễn Đức Duy" />
           </div>
-          <span class="status-pill">
-            <span class="status-dot"></span>
-            <span data-vi="Sẵn sàng đi thực tập" data-en="Open to Internship">Sẵn sàng đi thực tập</span>
-          </span>
         </div>
 
         <div>
-          <span class="hero-eyebrow">QA / Software Tester &amp; IT Business Analyst Portfolio</span>
           <h1 data-vi="NGUYỄN ĐỨC DUY" data-en="NGUYEN DUC DUY">NGUYỄN ĐỨC DUY</h1>
           <p class="hero-role"
-             data-vi="Thực tập sinh Kiểm thử Phần mềm (QA/Tester) &amp; Phân tích Nghiệp vụ (Business Analyst)"
-             data-en="Software Testing (QA/Tester) &amp; IT Business Analyst Intern">
-            Thực tập sinh Kiểm thử Phần mềm (QA/Tester) &amp; Phân tích Nghiệp vụ (Business Analyst)
+             data-vi="Thực tập sinh Kiểm thử Phần mềm (QA/Tester) &amp; Phân tích Nghiệp vụ (BA)"
+             data-en="Software Testing (QA/Tester) &amp; Business Analyst (BA) Intern">
+            Thực tập sinh Kiểm thử Phần mềm (QA/Tester) &amp; Phân tích Nghiệp vụ (BA)
           </p>
           <p class="hero-bio"
-             data-vi="Xin chào! Mình là <strong>Nguyễn Đức Duy</strong> (sinh ngày 10/12/2006), hiện là sinh viên ngành Công nghệ Thông tin tại <strong>Đại học CMC</strong> (2024 – 2027). Điểm mạnh của mình là sự cẩn thận, tư duy phản biện để nhìn ra các tình huống lỗi tiềm ẩn trước khi sản phẩm đến tay người dùng, kết hợp cùng khả năng đọc hiểu code/SQL và biến những ý tưởng rời rạc thành tài liệu yêu cầu rõ ràng. Trang hồ sơ này tổng hợp đầy đủ phần giới thiệu bản thân, câu chuyện đằng sau các dự án thực tế và ảnh chụp các chứng chỉ chính thức."
-             data-en="Hello! I am <strong>Nguyen Duc Duy</strong> (born Dec 10, 2006), an Information Technology undergraduate at <strong>CMC University</strong> (2024 – 2027). My strength lies in combining attention to detail and critical edge-case thinking with practical coding/SQL literacy to turn vague ideas into clear requirements and reliable software. This interactive portfolio presents my personal profile, career goals, plain-language project walkthroughs, and official certificate proofs.">
-            Xin chào! Mình là <strong>Nguyễn Đức Duy</strong> (sinh ngày 10/12/2006), hiện là sinh viên ngành Công nghệ Thông tin tại <strong>Đại học CMC</strong> (2024 – 2027). Điểm mạnh của mình là sự cẩn thận, tư duy phản biện để nhìn ra các tình huống lỗi tiềm ẩn trước khi sản phẩm đến tay người dùng, kết hợp cùng khả năng đọc hiểu code/SQL và biến những ý tưởng rời rạc thành tài liệu yêu cầu rõ ràng. Trang hồ sơ này tổng hợp đầy đủ phần giới thiệu bản thân, câu chuyện đằng sau các dự án thực tế và ảnh chụp các chứng chỉ chính thức.
+             data-vi="Sinh viên năm 3 ngành Công nghệ Thông tin tại Đại học CMC (2024–2027), định hướng Kiểm thử Phần mềm (QA/Tester) và Phân tích Nghiệp vụ (BA). Trang này lưu trữ các bản chạy thử, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực tương ứng với CV."
+             data-en="Third-year Information Technology student at CMC University (2024–2027), focusing on Software Testing (QA/Tester) and Business Analysis (BA). This page hosts live demos, specifications (SRS/RTM), test reports, and verified certificates linked from my CV.">
+            Sinh viên năm 3 ngành Công nghệ Thông tin tại Đại học CMC (2024–2027), định hướng Kiểm thử Phần mềm (QA/Tester) và Phân tích Nghiệp vụ (BA). Trang này lưu trữ các bản chạy thử, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực tương ứng với CV.
           </p>
 
-          <!-- ABOUT & CAREER GOALS GRID -->
-          <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-bottom: 16px;">
-            <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-left:3.5px solid #1E3A8A; border-radius:8px; padding:11px 14px; font-size:0.86rem; color:#334155;">
-              <strong style="color:#1E3A8A; display:block; margin-bottom:3px;" data-vi="🎯 Mục tiêu ngắn hạn (Thực tập sinh QA / BA)" data-en="🎯 Short-Term Goal (QA / BA Intern)">🎯 Mục tiêu ngắn hạn (Thực tập sinh QA / BA)</strong>
-              <span data-vi="Tham gia môi trường doanh nghiệp thực tế để rèn luyện kỹ năng viết Test Case, báo cáo lỗi chuẩn xác, kiểm thử tự động và hỗ trợ làm rõ yêu cầu giữa đội nghiệp vụ với lập trình viên."
-                    data-en="Join a real engineering team to sharpen Test Case design, clear bug reporting, test automation, and requirement clarification between stakeholders and developers.">
-                Tham gia môi trường doanh nghiệp thực tế để rèn luyện kỹ năng viết Test Case, báo cáo lỗi chuẩn xác, kiểm thử tự động và hỗ trợ làm rõ yêu cầu giữa đội nghiệp vụ với lập trình viên.
-              </span>
-            </div>
-            <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-left:3.5px solid #059669; border-radius:8px; padding:11px 14px; font-size:0.86rem; color:#334155;">
-              <strong style="color:#059669; display:block; margin-bottom:3px;" data-vi="🚀 Mục tiêu dài hạn (QA Automation / IT BA)" data-en="🚀 Long-Term Goal (QA Automation / IT BA)">🚀 Mục tiêu dài hạn (QA Automation / IT BA)</strong>
-              <span data-vi="Phát triển thành Kỹ sư Kiểm thử Tự động (QA Automation) hoặc Business Analyst chuyên sâu có nền tảng kỹ thuật vững (SQL, API, Code, CI/CD) cho các hệ thống phần mềm quy mô lớn."
-                    data-en="Grow into a technical QA Automation Engineer or IT Business Analyst capable of designing robust requirement architectures and automated quality pipelines at scale.">
-                Phát triển thành Kỹ sư Kiểm thử Tự động (QA Automation) hoặc Business Analyst chuyên sâu có nền tảng kỹ thuật vững (SQL, API, Code, CI/CD) cho các hệ thống phần mềm quy mô lớn.
-              </span>
-            </div>
+          <div class="hero-actions">
+            <a class="btn btn-cobalt" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_VN.pdf" target="_blank" rel="noopener">
+              📄 <span data-vi="Xem CV Tiếng Việt" data-en="Vietnamese CV (PDF)">Xem CV Tiếng Việt</span>
+            </a>
+            <a class="btn btn-dark-ghost" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_EN.pdf" target="_blank" rel="noopener">
+              🌐 <span data-vi="Xem CV Tiếng Anh" data-en="English CV (PDF)">Xem CV Tiếng Anh</span>
+            </a>
+            <a class="btn btn-dark-ghost" href="https://github.com/duynguyen1012" target="_blank" rel="noopener">
+              GitHub
+            </a>
+            <a class="btn btn-dark-ghost" href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">
+              LinkedIn
+            </a>
           </div>
 
-          <div class="meta-chips">
-            <span class="meta-chip">🎂 <span data-vi="Ngày sinh: 10/12/2006" data-en="DOB: Dec 10, 2006">Ngày sinh: 10/12/2006</span></span>
-            <span class="meta-chip">📍 <span data-vi="Nghĩa Tân, Cầu Giấy, Hà Nội" data-en="Nghia Tan, Cau Giay, Hanoi">Nghĩa Tân, Cầu Giấy, Hà Nội</span></span>
-            <span class="meta-chip">🎓 <span data-vi="Đại học CMC — CNTT (2024–2027)" data-en="CMC University — B.Sc. in IT (2024–2027)">Đại học CMC — CNTT (2024–2027)</span></span>
-            <span class="meta-chip">📞 0366 104 176</span>
-          </div>
-
-          <div class="cta-row">
-            <a class="btn btn-primary" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_VN.pdf" target="_blank" rel="noopener">
-              📄 <span data-vi="Xem / Tải CV Tiếng Việt (PDF)" data-en="Download Vietnamese CV (PDF)">Xem / Tải CV Tiếng Việt (PDF)</span>
-            </a>
-            <a class="btn btn-soft" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_EN.pdf" target="_blank" rel="noopener">
-              🌐 <span data-vi="Tải CV Tiếng Anh (PDF)" data-en="Download English CV (PDF)">Tải CV Tiếng Anh (PDF)</span>
-            </a>
-            <a class="btn btn-outline" href="https://github.com/duynguyen1012" target="_blank" rel="noopener">
-              💻 GitHub (@duynguyen1012)
-            </a>
-            <a class="btn btn-outline" href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">
-              🔗 LinkedIn
-            </a>
-            <a class="btn btn-outline" href="mailto:duyndpht@gmail.com">
-              ✉️ duyndpht@gmail.com
-            </a>
+          <div class="contact-bar">
+            <button type="button" class="copy-pill" onclick="copyContact('0366104176', this)">
+              <span>0366 104 176</span>
+              <span class="copy-tag" data-vi="Sao chép" data-en="Copy">Sao chép</span>
+            </button>
+            <button type="button" class="copy-pill" onclick="copyContact('duyndpht@gmail.com', this)">
+              <span>duyndpht@gmail.com</span>
+              <span class="copy-tag" data-vi="Sao chép" data-en="Copy">Sao chép</span>
+            </button>
           </div>
         </div>
       </div>
 
-      <!-- KPI STRIP -->
+      <!-- 4 KPI CARDS -->
       <div class="kpi-grid">
         <div class="kpi-card">
           <div class="kpi-num">65+</div>
-          <div class="kpi-label" data-vi="Kịch bản Test Tự động CI" data-en="Automated CI Test Suites">Kịch bản Test Tự động CI</div>
-          <div class="kpi-sub" data-vi="Playwright E2E + Pytest + Node Runner" data-en="Playwright E2E + Pytest + Node Runner">Playwright E2E + Pytest + Node Runner</div>
+          <div class="kpi-label" data-vi="Kịch bản Test Tự động CI" data-en="Automated CI Test Cases">Kịch bản Test Tự động CI</div>
+          <div class="kpi-sub mono">Playwright E2E + Pytest + Node</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-num">91% – 99.5%</div>
-          <div class="kpi-label" data-vi="Độ phủ Kiểm thử Logic Cốt lõi" data-en="Core Domain Code Coverage">Độ phủ Kiểm thử Logic Cốt lõi</div>
-          <div class="kpi-sub" data-vi="Chặn cổng CI nghiêm ngặt >= 90%" data-en="Strict >= 90% GitHub Actions CI gate">Chặn cổng CI nghiêm ngặt >= 90%</div>
+          <div class="kpi-label" data-vi="Độ phủ Kiểm thử Logic Cốt lõi" data-en="Core Logic Test Coverage">Độ phủ Kiểm thử Logic Cốt lõi</div>
+          <div class="kpi-sub" data-vi="Tự động chặn CI nếu dưới 90%" data-en="Auto-blocks CI below 90%">Tự động chặn CI nếu dưới 90%</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-num">2 Live Apps</div>
           <div class="kpi-label" data-vi="Hệ thống Thực tế Đang Chạy" data-en="Live Deployed Web Systems">Hệ thống Thực tế Đang Chạy</div>
-          <div class="kpi-sub" data-vi="Kèm đầy đủ SRS, ERD, Sequence &amp; RTM" data-en="Complete with SRS, ERD, Sequence &amp; RTM">Kèm đầy đủ SRS, ERD, Sequence &amp; RTM</div>
+          <div class="kpi-sub" data-vi="Kèm SRS, ERD, Sequence &amp; RTM" data-en="With SRS, ERD, Sequence &amp; RTM">Kèm SRS, ERD, Sequence &amp; RTM</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-num">5 + TOEIC</div>
-          <div class="kpi-label" data-vi="Chứng chỉ Quốc tế Có Minh chứng" data-en="Verified Credentials &amp; TOEIC">Chứng chỉ Quốc tế Có Minh chứng</div>
-          <div class="kpi-sub" data-vi="Google AI (Pro &amp; Essentials), Agile, Jira, TOEIC 510" data-en="Google AI (Pro &amp; Essentials), Agile, Jira, TOEIC 510">Google AI (Pro &amp; Essentials), Agile, Jira, TOEIC 510</div>
+          <div class="kpi-num">06</div>
+          <div class="kpi-label" data-vi="Chứng chỉ Quốc tế &amp; TOEIC 510" data-en="Verified Certs &amp; TOEIC 510">Chứng chỉ Quốc tế &amp; TOEIC 510</div>
+          <div class="kpi-sub" data-vi="Google AI, Agile, Jira &amp; ETS TOEIC" data-en="Google AI, Agile, Jira &amp; ETS TOEIC">Google AI, Agile, Jira &amp; ETS TOEIC</div>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- FLAGSHIP PROJECTS -->
+  <!-- PROJECTS SECTION -->
   <section class="section" id="projects">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Real-World Engineering, BA &amp; QA Case Studies</div>
-        <h2 data-vi="2 Dự án Thực tế Chủ lực (Giải thích Chi tiết &amp; Dễ hiểu)"
-            data-en="2 Flagship Real-World Projects (In-Depth &amp; Accessible Breakdown)">
-          2 Dự án Thực tế Chủ lực (Giải thích Chi tiết &amp; Dễ hiểu)
+        <h2>
+          <span class="h-accent"></span>
+          <span data-vi="Những dự án thực tế" data-en="Real-World Projects">Những dự án thực tế</span>
         </h2>
-        <p data-vi="Bấm vào từng ảnh giao diện để phóng to sắc nét, hoặc mở trực tiếp ứng dụng chạy thật &amp; tài liệu BA/QA trên GitHub."
-           data-en="Click any screenshot to zoom full-screen, or launch the live web apps and full BA/QA engineering specs directly.">
-          Bấm vào từng ảnh giao diện để phóng to sắc nét, hoặc mở trực tiếp ứng dụng chạy thật &amp; tài liệu BA/QA trên GitHub.
-        </p>
       </div>
 
-      <!-- PROJECT 1: VIETNAM TRAVEL PLANNER -->
-      <article class="project-showcase">
+      <!-- PROJECT 1 -->
+      <article class="project-card">
         <div class="proj-top">
           <div>
-            <div class="proj-badge-row">
-              <span class="tag-pill green" data-vi="Đang chạy Live (PWA)" data-en="Live PWA App">Đang chạy Live (PWA)</span>
-              <span class="tag-pill">Playwright E2E (12/12 PASS)</span>
-              <span class="tag-pill">99.55% Coverage</span>
-              <span class="tag-pill">BA SRS + 19 Business Rules + RTM</span>
+            <div class="proj-badges">
+              <span class="badge badge-pass">12/12 Playwright E2E PASS</span>
+              <span class="badge badge-pass">99.55% Line Coverage</span>
+              <span class="badge badge-tech">Offline PWA · SRS &amp; RTM</span>
             </div>
-            <h3 data-vi="1. Website Lập Kế hoạch Du lịch &amp; Chia Ngân sách Nhóm Thông minh (Vietnam Travel Planner v4.5)"
-                data-en="1. Vietnam Travel &amp; Smart Group Budget Planner (PWA v4.5)">
-              1. Website Lập Kế hoạch Du lịch &amp; Chia Ngân sách Nhóm Thông minh (Vietnam Travel Planner v4.5)
+            <h3 data-vi="1. Vietnam Travel Planner v4.5 – Web Lập Lịch trình &amp; Chia Tiền Nhóm"
+                data-en="1. Vietnam Travel Planner v4.5 – Offline Group Trip &amp; Expense PWA">
+              1. Vietnam Travel Planner v4.5 – Web Lập Lịch trình &amp; Chia Tiền Nhóm
             </h3>
             <div class="proj-role"
-                 data-vi="Vai trò: Business Analyst, QA Automation Engineer &amp; Web Developer | Công nghệ: JavaScript (ES Modules), Leaflet, Open-Meteo API, Chart.js, Service Worker PWA, Playwright"
-                 data-en="Role: Business Analyst, QA Automation Engineer &amp; Web Developer | Stack: JavaScript (ESM), Leaflet, Open-Meteo API, Chart.js, Offline PWA, Playwright">
-              Vai trò: Business Analyst, QA Automation Engineer &amp; Web Developer | Công nghệ: JavaScript (ES Modules), Leaflet, Open-Meteo API, Chart.js, Service Worker PWA, Playwright
+                 data-vi="Vai trò: QA Automation, Business Analyst &amp; Web Developer"
+                 data-en="Role: QA Automation, Business Analyst &amp; Web Developer">
+              Vai trò: QA Automation, Business Analyst &amp; Web Developer
             </div>
           </div>
           <div class="proj-links">
-            <a class="btn btn-primary" href="https://duynguyen1012.github.io/vietnam-travel-planner/" target="_blank" rel="noopener">
-              🚀 <span data-vi="Mở Web Chạy Thật" data-en="Launch Live App">Mở Web Chạy Thật</span>
+            <a class="btn btn-cobalt" href="https://duynguyen1012.github.io/vietnam-travel-planner/" target="_blank" rel="noopener">
+              <span data-vi="Mở Web Chạy Thật" data-en="Live Web App">Mở Web Chạy Thật</span>
             </a>
-            <a class="btn btn-soft" href="https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html" target="_blank" rel="noopener">
-              🧪 <span data-vi="Chạy 22 Test trên Web" data-en="Run 22 Live QA Checks">Chạy 22 Test trên Web</span>
+            <a class="btn btn-light-outline" href="https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html" target="_blank" rel="noopener">
+              <span data-vi="Chạy Test Trực tiếp" data-en="Live QA Runner">Chạy Test Trực tiếp</span>
             </a>
-            <a class="btn btn-outline" href="https://github.com/duynguyen1012/vietnam-travel-planner" target="_blank" rel="noopener">
-              📂 GitHub Repo
+            <a class="btn btn-light-outline" href="https://github.com/duynguyen1012/vietnam-travel-planner" target="_blank" rel="noopener">
+              GitHub
             </a>
           </div>
         </div>
 
-        <div class="plain-explain"
-             data-vi="<strong>Hiểu đơn giản trong 15 giây:</strong> Khi đi du lịch theo nhóm bạn, mọi người thường phải xem địa điểm ở một trang web, ghi lịch trình ra ghi chú (dễ bị trùng giờ di chuyển) và tính tiền chung bằng Excel rất rối. Mình đã tái cấu trúc toàn bộ từ một bài tập web tĩnh ở trường thành một <strong>ứng dụng lập kế hoạch du lịch hoàn chỉnh ngay trên trình duyệt (hoạt động cả khi mất mạng Wi-Fi/4G)</strong> cho 6 điểm đến &amp; 36 danh thắng Việt Nam: có bản đồ <code>Leaflet</code> nối tuyến tính tổng số km, dự báo thời tiết thực tế <code>Open-Meteo</code>, đổi 5 loại tiền tệ (<code>VND/USD/EUR/JPY/KRW</code>), cảnh báo trùng lịch <code>&lt;60 phút</code> và tự động <strong>tính toán ai cần chuyển khoản trả ai bao nhiêu tiền (kiểu Splitwise)</strong> để tối giản số lần chuyển khoản mà không lệch dù chỉ 1 đồng."
-             data-en="<strong>Plain-English Summary:</strong> Group travelers usually juggle static blogs, chat notes without overlap checks, and messy spreadsheets to split bills. Starting from a static university webpage, I rebuilt the entire product into an <strong>offline-capable Progressive Web App (PWA)</strong> covering 6 Vietnam destinations &amp; 36 landmarks — featuring interactive <code>Leaflet</code> Haversine km route maps, live <code>Open-Meteo</code> weather, 5-currency conversion (<code>VND/USD/EUR/JPY/KRW</code>), <code>&lt;60m</code> schedule conflict alerts, and a greedy <strong>Splitwise-style debt settlement engine</strong> that minimizes group transfers with exact <code>0 VND</code> net rounding balance.">
-          <strong>Hiểu đơn giản trong 15 giây:</strong> Khi đi du lịch theo nhóm bạn, mọi người thường phải xem địa điểm ở một trang web, ghi lịch trình ra ghi chú (dễ bị trùng giờ di chuyển) và tính tiền chung bằng Excel rất rối. Mình đã tái cấu trúc toàn bộ từ một bài tập web tĩnh ở trường thành một <strong>ứng dụng lập kế hoạch du lịch hoàn chỉnh ngay trên trình duyệt (hoạt động cả khi mất mạng Wi-Fi/4G)</strong> cho 6 điểm đến &amp; 36 danh thắng Việt Nam: có bản đồ <code>Leaflet</code> nối tuyến tính tổng số km, dự báo thời tiết thực tế <code>Open-Meteo</code>, đổi 5 loại tiền tệ (<code>VND/USD/EUR/JPY/KRW</code>), cảnh báo trùng lịch <code>&lt;60 phút</code> và tự động <strong>tính toán ai cần chuyển khoản trả ai bao nhiêu tiền (kiểu Splitwise)</strong> để tối giản số lần chuyển khoản mà không lệch dù chỉ 1 đồng.
-        </div>
+        <p class="proj-summary"
+           data-vi="Tái cấu trúc website tĩnh thành ứng dụng PWA chạy offline cho 6 điểm đến (36 địa điểm), tích hợp bản đồ Leaflet tính quãng đường (km), thời tiết Open-Meteo, quy đổi 5 ngoại tệ, cảnh báo trùng lịch &lt;60 phút và chia tiền nhóm kiểu Splitwise không lệch số lẻ."
+           data-en="Rebuilt a static coursework site into an offline-capable PWA covering 6 destinations (36 landmarks). Integrates Leaflet route distance maps (km), live Open-Meteo weather, 5-currency conversion, &lt;60m schedule conflict alerts, and Splitwise-style group settlement with zero rounding drift.">
+          Tái cấu trúc website tĩnh thành ứng dụng PWA chạy offline cho 6 điểm đến (36 địa điểm), tích hợp bản đồ Leaflet tính quãng đường (km), thời tiết Open-Meteo, quy đổi 5 ngoại tệ, cảnh báo trùng lịch &lt;60 phút và chia tiền nhóm kiểu Splitwise không lệch số lẻ.
+        </p>
 
-        <div class="proj-gallery">
-          <div class="shot-card" onclick="openLightbox('assets/travel-home.jpg', 'Vietnam Travel Planner — Bản đồ di sản Leaflet, thời tiết trực tiếp Open-Meteo & gợi ý điểm đến thông minh')">
-            <img src="assets/travel-home.jpg" alt="Vietnam Travel Planner Home Map & Weather" loading="lazy" />
-            <div class="shot-cap" data-vi="🔍 Bản đồ Leaflet &amp; Thời tiết Open-Meteo thực tế" data-en="🔍 Interactive Leaflet Map &amp; Live Open-Meteo Weather">🔍 Bản đồ Leaflet &amp; Thời tiết Open-Meteo thực tế</div>
+        <!-- HORIZONTAL SCROLL-SNAP GALLERY -->
+        <div class="carousel-wrap">
+          <div class="carousel-track" id="travel-carousel" onscroll="syncDots(this, 'travel-dots')">
+            <div class="shot-slide" onclick="openLightbox('assets/travel-home.jpg', 'Vietnam Travel Planner — Bản đồ Leaflet & thời tiết Open-Meteo')">
+              <img src="assets/travel-home.jpg" alt="Leaflet Map & Open-Meteo Weather" loading="lazy" />
+              <div class="shot-foot">
+                <span data-vi="Bản đồ Leaflet &amp; Thời tiết" data-en="Leaflet Map &amp; Weather">Bản đồ Leaflet &amp; Thời tiết</span>
+                <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
+              </div>
+            </div>
+            <div class="shot-slide" onclick="openLightbox('assets/travel-planner.jpg', 'Smart Planner — Đổi 5 ngoại tệ & chia tiền nhóm Splitwise')">
+              <img src="assets/travel-planner.jpg" alt="Multi-Currency & Splitwise Settlement" loading="lazy" />
+              <div class="shot-foot">
+                <span data-vi="Đổi 5 ngoại tệ &amp; Chia tiền" data-en="5-Currency &amp; Debt Split">Đổi 5 ngoại tệ &amp; Chia tiền</span>
+                <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
+              </div>
+            </div>
+            <div class="shot-slide" onclick="openLightbox('assets/travel-qa-hub.jpg', 'QA Runner — Chạy 22 kiểm thử tự động ngay trên trình duyệt')">
+              <img src="assets/travel-qa-hub.jpg" alt="In-Browser QA Runner" loading="lazy" />
+              <div class="shot-foot">
+                <span data-vi="QA Runner &amp; Bug Reports" data-en="QA Runner &amp; Bug Reports">QA Runner &amp; Bug Reports</span>
+                <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
+              </div>
+            </div>
           </div>
-          <div class="shot-card" onclick="openLightbox('assets/travel-planner.jpg', 'Smart Planner — Chuyển đổi 5 ngoại tệ, trần ngân sách 3 mức & thuật toán khấu trừ công nợ nhóm Splitwise')">
-            <img src="assets/travel-planner.jpg" alt="Smart Planner Multi-Currency & Splitwise" loading="lazy" />
-            <div class="shot-cap" data-vi="🔍 Đổi 5 loại tiền &amp; Chia tiền nhóm kiểu Splitwise" data-en="🔍 5-Currency Switcher &amp; Splitwise Debt Settlement">🔍 Đổi 5 loại tiền &amp; Chia tiền nhóm kiểu Splitwise</div>
-          </div>
-          <div class="shot-card" onclick="openLightbox('assets/travel-qa-hub.jpg', 'In-Browser QA Runner — Chạy trực tiếp 22 kiểm thử tự động ngay trên trình duyệt kèm 8 Bug Reports')">
-            <img src="assets/travel-qa-hub.jpg" alt="In-Browser QA Runner 22/22 PASS" loading="lazy" />
-            <div class="shot-cap" data-vi="🔍 Trung tâm QA trực tuyến (22/22 PASS) &amp; Bug Reports" data-en="🔍 Live In-Browser QA Runner (22/22 PASS) &amp; Bug Hub">🔍 Trung tâm QA trực tuyến (22/22 PASS) &amp; Bug Reports</div>
+          <div class="carousel-dots" id="travel-dots">
+            <button type="button" class="c-dot active" onclick="scrollSlide('travel-carousel', 0)" aria-label="Slide 1"></button>
+            <button type="button" class="c-dot" onclick="scrollSlide('travel-carousel', 1)" aria-label="Slide 2"></button>
+            <button type="button" class="c-dot" onclick="scrollSlide('travel-carousel', 2)" aria-label="Slide 3"></button>
           </div>
         </div>
 
         <div class="pillars-grid">
           <div class="pillar-box">
-            <h4 data-vi="🛡️ Đóng góp Kiểm thử Phần mềm (QA &amp; Automation)" data-en="🛡️ Software Testing &amp; QA Deliverables">🛡️ Đóng góp Kiểm thử Phần mềm (QA &amp; Automation)</h4>
+            <h4>
+              <span data-vi="Kiểm thử Phần mềm (QA)" data-en="Software Testing (QA)">Kiểm thử Phần mềm (QA)</span>
+              <a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md" target="_blank" rel="noopener" data-vi="8 Bug Reports ↗" data-en="8 Bug Reports ↗">8 Bug Reports ↗</a>
+            </h4>
             <ul>
-              <li data-vi="<strong>Kiểm tra kỹ mọi tình huống biên:</strong> Viết <strong>24 bài test tự động</strong> kiểm tra các lỗi dễ sót như nhập số tiền âm, lịch trùng giờ hay tính sai số lẻ khi chia tiền nhóm (đạt <strong>99.55% độ phủ code</strong>)."
-                  data-en="<strong>Edge-case &amp; logic verification:</strong> Built <strong>24 unit/static tests</strong> covering boundary values (negative costs, time overlaps, exact rounding balance) reaching <strong>99.55% coverage</strong>.">
-                <strong>Kiểm tra kỹ mọi tình huống biên:</strong> Viết <strong>24 bài test tự động</strong> kiểm tra các lỗi dễ sót như nhập số tiền âm, lịch trùng giờ hay tính sai số lẻ khi chia tiền nhóm (đạt <strong>99.55% độ phủ code</strong>).
+              <li data-vi="<span class='mono'>24</span> unit test (<strong class='mono'>99.55%</strong> line coverage) kiểm tra các điều kiện biên nhập liệu, quy đổi ngoại tệ và làm tròn chia tiền nhóm."
+                  data-en="<span class='mono'>24</span> unit tests (<strong class='mono'>99.55%</strong> line coverage) covering input boundaries, multi-currency conversion, and group settlement.">
+                <span class="mono">24</span> unit test (<strong class="mono">99.55%</strong> line coverage) kiểm tra các điều kiện biên nhập liệu, quy đổi ngoại tệ và làm tròn chia tiền nhóm.
               </li>
-              <li data-vi="<strong>Giả lập người dùng thật trên trình duyệt (Playwright):</strong> Chạy tự động <strong>12 kịch bản</strong> cho toàn bộ thao tác thêm/sửa/xóa, hoàn tác (Undo), chia tiền nhóm, hiển thị điện thoại (<code>390px</code>) và chặn lỗi bảo mật khi nhập ký tự độc hại (XSS, lỗi công thức Excel CSV)."
-                  data-en="<strong>End-to-End browser automation (Playwright):</strong> Ran <strong>12 Chromium E2E flows</strong> covering full CRUD, Undo, Splitwise debt settlement, <code>390px</code> mobile layout, and <strong>Stored DOM XSS / CSV Formula Injection</strong> guards.">
-                <strong>Giả lập người dùng thật trên trình duyệt (Playwright):</strong> Chạy tự động <strong>12 kịch bản</strong> cho toàn bộ thao tác thêm/sửa/xóa, hoàn tác (Undo), chia tiền nhóm, hiển thị điện thoại (<code>390px</code>) và chặn lỗi bảo mật khi nhập ký tự độc hại (XSS, lỗi file Excel CSV).
+              <li data-vi="<span class='mono'>12</span> kịch bản <strong>Playwright E2E</strong> kiểm thử CRUD, Undo, chia tiền Splitwise, chống DOM XSS &amp; CSV Formula Injection và giao diện mobile <span class='mono'>390px</span>."
+                  data-en="<span class='mono'>12</span> <strong>Playwright E2E</strong> scenarios verifying CRUD, Undo, Splitwise settlement, DOM XSS &amp; CSV Formula Injection guards, and <span class='mono'>390px</span> mobile layout.">
+                <span class="mono">12</span> kịch bản <strong>Playwright E2E</strong> kiểm thử CRUD, Undo, chia tiền Splitwise, chống DOM XSS &amp; CSV Formula Injection và giao diện mobile <span class="mono">390px</span>.
               </li>
-              <li data-vi="<strong>Tìm &amp; xử lý triệt để 8 lỗi thực tế:</strong> Ghi nhận chi tiết <strong>8 Bug Reports chuẩn Jira</strong> kèm các bước tái hiện và nguyên nhân gốc rễ, như lỗi sập biểu đồ khi vẽ lại, lỗi tự ép giá trị rỗng thành 0đ và tối ưu nén ảnh giảm <code>77.4%</code> dung lượng (<a href='https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md' target='_blank' style='color:#2563EB;font-weight:700;'>Xem 8 Bug Reports ↗</a>)."
-                  data-en="<strong>Logged &amp; fixed 8 real defects:</strong> Documented <strong>8 Jira-standard Bug Reports</strong> with reproduction steps &amp; root cause analysis—fixing chart crashes, null-to-zero coercion, and shrinking asset size by <code>77.4%</code> (<a href='https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md' target='_blank' style='color:#2563EB;font-weight:700;'>Read Test Plan &amp; Bugs ↗</a>).">
-                <strong>Tìm &amp; xử lý triệt để 8 lỗi thực tế:</strong> Ghi nhận chi tiết <strong>8 Bug Reports chuẩn Jira</strong> kèm các bước tái hiện và nguyên nhân gốc rễ, như lỗi sập biểu đồ khi vẽ lại, lỗi tự ép giá trị rỗng thành 0đ và tối ưu nén ảnh giảm <code>77.4%</code> dung lượng (<a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md" target="_blank" style="color:#2563EB;font-weight:700;">Xem 8 Bug Reports ↗</a>).
+              <li data-vi="Lập và xử lý triệt để <span class='mono'>8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA)."
+                  data-en="Documented and resolved <span class='mono'>8</span> Jira-standard Bug Reports with Root Cause Analysis (RCA).">
+                Lập và xử lý triệt để <span class="mono">8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA).
               </li>
             </ul>
           </div>
 
           <div class="pillar-box">
-            <h4 data-vi="📋 Đóng góp Phân tích Nghiệp vụ (Business Analysis)" data-en="📋 Business Analysis (BA) Deliverables">📋 Đóng góp Phân tích Nghiệp vụ (Business Analysis)</h4>
+            <h4>
+              <span data-vi="Phân tích Nghiệp vụ (BA)" data-en="Business Analysis (BA)">Phân tích Nghiệp vụ (BA)</span>
+              <a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md" target="_blank" rel="noopener" data-vi="Tài liệu SRS ↗" data-en="BA SRS Spec ↗">Tài liệu SRS ↗</a>
+            </h4>
             <ul>
-              <li data-vi="<strong>Tìm điểm nghẽn &amp; cải tiến quy trình:</strong> So sánh bản cũ còn thiếu tính năng với bản mới (<strong>As-Is → To-Be</strong>) để biến trang web xem thông tin đơn thuần thành công cụ lập lịch &amp; chia tiền dùng được ngay."
-                  data-en="<strong>Workflow improvement (As-Is → To-Be):</strong> Identified pain points in the static coursework page and redesigned the end-to-end trip &amp; expense experience.">
-                <strong>Tìm điểm nghẽn &amp; cải tiến quy trình:</strong> So sánh bản cũ còn thiếu tính năng với bản mới (<strong>As-Is → To-Be</strong>) để biến trang web xem thông tin đơn thuần thành công cụ lập lịch &amp; chia tiền dùng được ngay.
+              <li data-vi="Phân tích và chuyển đổi quy trình <span class='mono'>As-Is → To-Be</span> từ trang thông tin tĩnh sang ứng dụng lập lịch và quản lý ngân sách."
+                  data-en="Modeled the <span class='mono'>As-Is → To-Be</span> workflow transition from static destination guide to interactive trip &amp; budget planner.">
+                Phân tích và chuyển đổi quy trình <span class="mono">As-Is → To-Be</span> từ trang thông tin tĩnh sang ứng dụng lập lịch và quản lý ngân sách.
               </li>
-              <li data-vi="<strong>Viết bộ tài liệu đặc tả dễ hiểu (SRS):</strong> Mô tả rõ ràng <strong>7 câu chuyện người dùng (User Stories)</strong> theo tình huống thực tế và <strong>19 quy tắc tính toán (BR-01–BR-19)</strong> giúp Dev lập trình đúng ngay từ đầu."
-                  data-en="<strong>Clear SRS specification:</strong> Authored <strong>7 Gherkin User Stories</strong> and <strong>19 Business Rules (BR-01–BR-19)</strong> covering validation, multi-currency conversion, and group settlement.">
-                <strong>Viết bộ tài liệu đặc tả dễ hiểu (SRS):</strong> Mô tả rõ ràng <strong>7 câu chuyện người dùng (User Stories)</strong> theo tình huống thực tế và <strong>19 quy tắc tính toán (BR-01–BR-19)</strong> giúp Dev lập trình đúng ngay từ đầu.
+              <li data-vi="Biên soạn tài liệu SRS gồm <span class='mono'>7</span> User Stories chuẩn Gherkin (<span class='mono'>Given/When/Then</span>) và <span class='mono'>19</span> quy tắc nghiệp vụ (<span class='mono'>BR-01–BR-19</span>)."
+                  data-en="Authored SRS with <span class='mono'>7</span> Gherkin User Stories (<span class='mono'>Given/When/Then</span>) and <span class='mono'>19</span> Business Rules (<span class='mono'>BR-01–BR-19</span>).">
+                Biên soạn tài liệu SRS gồm <span class="mono">7</span> User Stories chuẩn Gherkin (<span class="mono">Given/When/Then</span>) và <span class='mono'>19</span> quy tắc nghiệp vụ (<span class="mono">BR-01–BR-19</span>).
               </li>
-              <li data-vi="<strong>Vẽ sơ đồ luồng &amp; bảng đối chiếu yêu cầu (RTM):</strong> Nối từng yêu cầu nghiệp vụ sang đúng hàm xử lý và mã bài test để đảm bảo không bỏ sót chức năng nào (<a href='https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md' target='_blank' style='color:#2563EB;font-weight:700;'>Xem tài liệu SRS ↗</a>)."
-                  data-en="<strong>Sequence modeling &amp; Traceability (RTM):</strong> Mapped every requirement to source functions and test cases so nothing falls through the cracks (<a href='https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md' target='_blank' style='color:#2563EB;font-weight:700;'>Read BA SRS ↗</a>).">
-                <strong>Vẽ sơ đồ luồng &amp; bảng đối chiếu yêu cầu (RTM):</strong> Nối từng yêu cầu nghiệp vụ sang đúng hàm xử lý và mã bài test để đảm bảo không bỏ sót chức năng nào (<a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md" target="_blank" style="color:#2563EB;font-weight:700;">Xem tài liệu SRS ↗</a>).
+              <li data-vi="Vẽ sơ đồ Sequence Diagram và lập Ma trận Truy vết Yêu cầu hai chiều (<strong>RTM</strong>) nối tới từng bài test."
+                  data-en="Created Sequence Diagrams and a bidirectional Requirements Traceability Matrix (<strong>RTM</strong>) mapped to test cases.">
+                Vẽ sơ đồ Sequence Diagram và lập Ma trận Truy vết Yêu cầu hai chiều (<strong>RTM</strong>) nối tới từng bài test.
               </li>
             </ul>
           </div>
         </div>
       </article>
 
-      <!-- PROJECT 2: BIOMETRIC ETL -->
-      <article class="project-showcase">
+      <!-- PROJECT 2 -->
+      <article class="project-card">
         <div class="proj-top">
           <div>
-            <div class="proj-badge-row">
-              <span class="tag-pill green" data-vi="Live Analytics Demo" data-en="Live Analytics Demo">Live Analytics Demo</span>
-              <span class="tag-pill">29 Pytest (91% Coverage)</span>
-              <span class="tag-pill">FastAPI + SQLite WAL + FastMCP</span>
-              <span class="tag-pill">SQLite ERD + Sequence + QA RTM</span>
+            <div class="proj-badges">
+              <span class="badge badge-pass">29 Pytest · 91% Coverage</span>
+              <span class="badge badge-pass">CI Gate &ge;90%</span>
+              <span class="badge badge-tech">Python · SQLite WAL · FastAPI · MCP</span>
             </div>
-            <h3 data-vi="2. Hệ thống Đường ống Dữ liệu Sinh trắc học &amp; Thể thao Đa môn (Personal Biometric ETL Pipeline)"
-                data-en="2. Personal Biometric &amp; Multi-Sport ETL Data Pipeline (biometric-etl)">
-              2. Hệ thống Đường ống Dữ liệu Sinh trắc học &amp; Thể thao Đa môn (Personal Biometric ETL Pipeline)
+            <h3 data-vi="2. Personal Biometric ETL Pipeline – Hệ thống Đường ống Dữ liệu Sinh trắc học"
+                data-en="2. Personal Biometric ETL Pipeline – Health &amp; Multi-Sport Analytics">
+              2. Personal Biometric ETL Pipeline – Hệ thống Đường ống Dữ liệu Sinh trắc học
             </h3>
             <div class="proj-role"
-                 data-vi="Vai trò: Technical BA, QA Engineer &amp; Python Backend Developer | Công nghệ: Python 3.11+, SQLite (WAL), FastAPI, Chart.js, FastMCP, Pydantic v2, Pytest, Docker, GitHub Actions"
-                 data-en="Role: Technical BA, QA Engineer &amp; Python Developer | Stack: Python 3.11+, SQLite (WAL), FastAPI, Chart.js, FastMCP, Pydantic v2, Pytest, Docker, GitHub Actions">
-              Vai trò: Technical BA, QA Engineer &amp; Python Developer | Công nghệ: Python 3.11+, SQLite (WAL), FastAPI, Chart.js, FastMCP, Pydantic v2, Pytest, Docker, GitHub Actions
+                 data-vi="Vai trò: QA Engineer, Technical BA &amp; Python Developer"
+                 data-en="Role: QA Engineer, Technical BA &amp; Python Developer">
+              Vai trò: QA Engineer, Technical BA &amp; Python Developer
             </div>
           </div>
           <div class="proj-links">
-            <a class="btn btn-primary" href="https://duynguyen1012.github.io/biometric-etl/" target="_blank" rel="noopener">
-              📊 <span data-vi="Mở Dashboard Demo" data-en="Open Live Dashboard">Mở Dashboard Demo</span>
+            <a class="btn btn-cobalt" href="https://duynguyen1012.github.io/biometric-etl/" target="_blank" rel="noopener">
+              <span data-vi="Mở Dashboard Demo" data-en="Live Dashboard">Mở Dashboard Demo</span>
             </a>
-            <a class="btn btn-soft" href="https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md" target="_blank" rel="noopener">
-              📐 <span data-vi="Xem ERD &amp; Đặc tả BA/QA" data-en="View ERD &amp; BA/QA Spec">Xem ERD &amp; Đặc tả BA/QA</span>
+            <a class="btn btn-light-outline" href="https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md" target="_blank" rel="noopener">
+              <span data-vi="Xem ERD &amp; Spec" data-en="ERD &amp; Spec">Xem ERD &amp; Spec</span>
             </a>
-            <a class="btn btn-outline" href="https://github.com/duynguyen1012/biometric-etl" target="_blank" rel="noopener">
-              📂 GitHub Repo
+            <a class="btn btn-light-outline" href="https://github.com/duynguyen1012/biometric-etl" target="_blank" rel="noopener">
+              GitHub
             </a>
           </div>
         </div>
 
-        <div class="plain-explain"
-             data-vi="<strong>Hiểu đơn giản trong 15 giây:</strong> Đồng hồ thông minh ghi lại giấc ngủ, nhịp tim lúc nghỉ (RHR) và các buổi tập Cầu lông, Gym, Chạy bộ, Bơi lội nhưng dữ liệu thường bị nhiễu cảm biến (ví dụ đồng hồ đếm nhầm nhịp quay đầu giữa bể bơi thành 2 vòng bơi) và nằm rời rạc trên điện thoại. Mình xây dựng <strong>hệ thống tự động thu thập, làm sạch nhiễu và chuẩn hóa dữ liệu vào kho SQLite</strong>, tính toán điểm Sẵn sàng cơ thể mỗi sáng (<strong>Readiness 0–100</strong>) cùng xu hướng thể lực/mệt mỏi 60 ngày, hiển thị trực quan trên <strong>Web Dashboard</strong>, đồng thời mở cổng <strong>MCP Server</strong> để trợ lý AI (Claude/Cursor) đọc số liệu thật khi tư vấn lịch tập và tự động đồng bộ báo cáo tuần lên <strong>Google Drive</strong>."
-             data-en="<strong>Plain-English Summary:</strong> Smartwatch health metrics (sleep, resting heart rate) and multi-sport workouts (Badminton, Gym, Running, Swimming) often suffer from raw sensor spikes (such as mid-pool turn splits in binary <code>.FIT</code> swim files) and stay locked in phone apps. I built an automated <strong>Python ETL pipeline</strong> that ingests data from <code>Intervals.icu REST API</code>, denoises sensor anomalies, persists idempotent records into a <strong>SQLite WAL warehouse</strong>, computes daily <strong>Readiness (0–100)</strong> and 60-day Fitness/Fatigue curves, and serves insights via a <strong>FastAPI + Chart.js Dashboard</strong>, a <strong>5-tool FastMCP AI Server</strong>, and weekly <strong>GitHub Actions → Google Drive</strong> reports.">
-          <strong>Hiểu đơn giản trong 15 giây:</strong> Đồng hồ thông minh ghi lại giấc ngủ, nhịp tim lúc nghỉ (RHR) và các buổi tập Cầu lông, Gym, Chạy bộ, Bơi lội nhưng dữ liệu thường bị nhiễu cảm biến (ví dụ đồng hồ đếm nhầm nhịp quay đầu giữa bể bơi thành 2 vòng bơi) và nằm rời rạc trên điện thoại. Mình xây dựng <strong>hệ thống tự động thu thập, làm sạch nhiễu và chuẩn hóa dữ liệu vào kho SQLite</strong>, tính toán điểm Sẵn sàng cơ thể mỗi sáng (<strong>Readiness 0–100</strong>) cùng xu hướng thể lực/mệt mỏi 60 ngày, hiển thị trực quan trên <strong>Web Dashboard</strong>, đồng thời mở cổng <strong>MCP Server</strong> để trợ lý AI (Claude/Cursor) đọc số liệu thật khi tư vấn lịch tập và tự động đồng bộ báo cáo tuần lên <strong>Google Drive</strong>.
-        </div>
+        <p class="proj-summary"
+           data-vi="Xây dựng đường ống dữ liệu (ETL) bằng Python tự động đồng bộ chỉ số sinh trắc học (giấc ngủ, nhịp tim nghỉ RHR) và dữ liệu luyện tập đa môn từ thiết bị đeo qua REST API vào SQLite (WAL). Hệ thống tự động lọc nhiễu cảm biến, tính điểm phục hồi (Readiness 0–100) cùng tải vận động 60 ngày, hiển thị trên FastAPI Dashboard và cung cấp cổng MCP Server cho trợ lý AI."
+           data-en="Built a Python ETL pipeline syncing wearable biometric metrics (sleep, resting heart rate RHR) and multi-sport workouts via REST API into SQLite (WAL). The system filters sensor noise, computes daily Readiness (0–100) and 60-day training load, serves a FastAPI Dashboard, and exposes an MCP Server for AI assistants.">
+          Xây dựng đường ống dữ liệu (ETL) bằng Python tự động đồng bộ chỉ số sinh trắc học (giấc ngủ, nhịp tim nghỉ RHR) và dữ liệu luyện tập đa môn từ thiết bị đeo qua REST API vào SQLite (WAL). Hệ thống tự động lọc nhiễu cảm biến, tính điểm phục hồi (Readiness 0–100) cùng tải vận động 60 ngày, hiển thị trên FastAPI Dashboard và cung cấp cổng MCP Server cho trợ lý AI.
+        </p>
 
-        <div class="proj-gallery">
-          <div class="shot-card" onclick="openLightbox('assets/biometric-dashboard.jpg', 'Biometric & Multi-Sport Analytics Dashboard — Điểm Readiness (0–100), phân bổ 5 vùng nhịp tim & đường cong Thể lực / Mệt mỏi 60 ngày')">
-            <img src="assets/biometric-dashboard.jpg" alt="Biometric & Multi-Sport Live Analytics Dashboard" style="height: 240px;" loading="lazy" />
-            <div class="shot-cap" data-vi="🔍 Giao diện Dashboard Phân tích Sinh trắc học &amp; Đa môn (Bấm để phóng to)" data-en="🔍 Biometric &amp; Multi-Sport Live Analytics Dashboard (Click to zoom)">🔍 Giao diện Dashboard Phân tích Sinh trắc học &amp; Đa môn (Bấm để phóng to)</div>
+        <div class="carousel-wrap">
+          <div class="carousel-track">
+            <div class="shot-slide single-wide" onclick="openLightbox('assets/biometric-dashboard.jpg', 'Biometric & Multi-Sport Dashboard — Điểm Readiness (0–100), phân bổ 5 vùng nhịp tim & đường cong tải vận động 60 ngày')">
+              <img src="assets/biometric-dashboard.jpg" alt="Biometric & Multi-Sport Live Analytics Dashboard" loading="lazy" />
+              <div class="shot-foot">
+                <span data-vi="FastAPI Dashboard — Readiness &amp; Tải vận động 60 ngày" data-en="FastAPI Dashboard — Readiness &amp; 60-Day Training Load">FastAPI Dashboard — Readiness &amp; Tải vận động 60 ngày</span>
+                <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="pillars-grid">
           <div class="pillar-box">
-            <h4 data-vi="🛡️ Đóng góp Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)" data-en="🛡️ Data Quality, API &amp; Reliability QA">🛡️ Đóng góp Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)</h4>
+            <h4>
+              <span data-vi="Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)" data-en="Data &amp; Reliability QA">Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)</span>
+            </h4>
             <ul>
-              <li data-vi="<strong>Kiểm thử tự động đạt 91% độ phủ code:</strong> Viết <strong>29 bài test Pytest</strong> kiểm tra xuyên suốt từ bước lấy dữ liệu API, tính điểm sức khỏe đến xuất báo cáo; hệ thống tự động chặn cập nhật nếu độ phủ xuống dưới <code>90%</code>."
-                  data-en="<strong>91% automated test coverage:</strong> Engineered <strong>29 Pytest unit &amp; integration tests</strong> across ingestion, scoring, and exports with a strict <code>&gt;= 90%</code> CI quality gate.">
-                <strong>Kiểm thử tự động đạt 91% độ phủ code:</strong> Viết <strong>29 bài test Pytest</strong> kiểm tra xuyên suốt từ bước lấy dữ liệu API, tính điểm sức khỏe đến xuất báo cáo; hệ thống tự động chặn cập nhật nếu độ phủ xuống dưới <code>90%</code>.
+              <li data-vi="<span class='mono'>29</span> bài test tự động Pytest (<strong class='mono'>91%</strong> coverage, tự động chặn CI nếu dưới <strong class='mono'>90%</strong>) cùng kịch bản chạy thử E2E <span class='mono'>70</span> ngày dữ liệu giả lập."
+                  data-en="<span class='mono'>29</span> Pytest unit &amp; integration tests (<strong class='mono'>91%</strong> coverage, auto-blocking CI below <strong class='mono'>90%</strong>) plus a <span class='mono'>70</span>-day simulated E2E pipeline run.">
+                <span class="mono">29</span> bài test tự động Pytest (<strong class="mono">91%</strong> coverage, tự động chặn CI nếu dưới <strong class="mono">90%</strong>) cùng kịch bản chạy thử E2E <span class="mono">70</span> ngày dữ liệu giả lập.
               </li>
-              <li data-vi="<strong>Kiểm thử các tình huống sự cố khó:</strong> Giả lập mạng chập chờn / máy chủ quá tải (<strong>HTTP 408/429/5xx</strong>) để kiểm tra khả năng tự thử lại, lọc bỏ chỉ số cảm biến sai bất thường và tự khôi phục khi file cơ sở dữ liệu bị lỗi."
-                  data-en="<strong>Fault-tolerance &amp; recovery testing:</strong> Simulated HTTP <code>408/429/5xx</code> rate-limits/timeouts, filtered physiological sensor glitches, and verified automatic corrupt SQLite recovery.">
-                <strong>Kiểm thử các tình huống sự cố khó:</strong> Giả lập mạng chập chờn / máy chủ quá tải (<strong>HTTP 408/429/5xx</strong>) để kiểm tra khả năng tự thử lại, lọc bỏ chỉ số cảm biến sai bất thường và tự khôi phục khi file cơ sở dữ liệu bị lỗi.
+              <li data-vi="Giả lập lỗi mạng HTTP <span class='mono'>408/429/5xx</span> để kiểm thử cơ chế retry backoff, lọc ngoại lai cảm biến và tự khôi phục DB hỏng (<span class='mono'>PRAGMA quick_check</span>)."
+                  data-en="Simulated HTTP <span class='mono'>408/429/5xx</span> network errors to verify retry backoff, sensor outlier filtering, and corrupt DB recovery (<span class='mono'>PRAGMA quick_check</span>).">
+                Giả lập lỗi mạng HTTP <span class="mono">408/429/5xx</span> để kiểm thử cơ chế retry backoff, lọc ngoại lai cảm biến và tự khôi phục DB hỏng (<span class="mono">PRAGMA quick_check</span>).
               </li>
-              <li data-vi="<strong>Bảo vệ an toàn dữ liệu cá nhân:</strong> Cài đặt công cụ quét tự động trên GitHub để đảm bảo không bị lộ khóa API, thông tin sức khỏe riêng tư (PII) hay lỗi mã độc trên giao diện báo cáo."
-                  data-en="<strong>Security &amp; privacy CI guards:</strong> Automated GitHub checks blocking accidental secret/PII leaks and sanitizing dashboard outputs.">
-                <strong>Bảo vệ an toàn dữ liệu cá nhân:</strong> Cài đặt công cụ quét tự động trên GitHub để đảm bảo không bị lộ khóa API, thông tin sức khỏe riêng tư (PII) hay lỗi mã độc trên giao diện báo cáo.
+              <li data-vi="Quét rò rỉ <strong>PII / API Key</strong> tự động trên GitHub Actions CI và kiểm thử chống XSS trên báo cáo xuất ra."
+                  data-en="Automated <strong>PII / API Key</strong> leak scanning in GitHub Actions CI and XSS sanitization checks on exported reports.">
+                Quét rò rỉ <strong>PII / API Key</strong> tự động trên GitHub Actions CI và kiểm tra chống XSS trên báo cáo xuất ra.
               </li>
             </ul>
           </div>
 
           <div class="pillar-box">
-            <h4 data-vi="📋 Đóng góp Phân tích Hệ thống &amp; Dữ liệu (BA)" data-en="📋 Technical BA &amp; Data Modeling">📋 Đóng góp Phân tích Hệ thống &amp; Dữ liệu (BA)</h4>
+            <h4>
+              <span data-vi="Phân tích Hệ thống &amp; Dữ liệu (BA)" data-en="Systems &amp; Data Analysis (BA)">Phân tích Hệ thống &amp; Dữ liệu (BA)</span>
+              <a href="https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md" target="_blank" rel="noopener" data-vi="Tài liệu Spec ↗" data-en="System Spec ↗">Tài liệu Spec ↗</a>
+            </h4>
             <ul>
-              <li data-vi="<strong>Chốt rõ yêu cầu hệ thống:</strong> Mô tả chi tiết <strong>7 tính năng chính (FR)</strong> và <strong>4 tiêu chuẩn vận hành (NFR)</strong> về tự động thử lại khi mất kết nối và bảo mật thông tin người dùng."
-                  data-en="<strong>Clear system specification:</strong> Defined <strong>7 Functional Requirements (FR-01..07)</strong> and <strong>4 NFRs</strong> covering resilience and privacy.">
-                <strong>Chốt rõ yêu cầu hệ thống:</strong> Mô tả chi tiết <strong>7 tính năng chính (FR)</strong> và <strong>4 tiêu chuẩn vận hành (NFR)</strong> về tự động thử lại khi mất kết nối và bảo mật thông tin người dùng.
+              <li data-vi="Đặc tả <span class='mono'>7</span> yêu cầu chức năng (FR) và <span class='mono'>4</span> yêu cầu phi chức năng (NFR) về cơ chế tự thử lại khi lỗi mạng và bảo mật dữ liệu."
+                  data-en="Specified <span class='mono'>7</span> Functional Requirements (FR) and <span class='mono'>4</span> NFRs covering network retry resilience and data security.">
+                Đặc tả <span class="mono">7</span> yêu cầu chức năng (FR) và <span class="mono">4</span> yêu cầu phi chức năng (NFR) về cơ chế tự thử lại khi lỗi mạng và bảo mật dữ liệu.
               </li>
-              <li data-vi="<strong>Thiết kế cấu trúc kho dữ liệu (4 bảng):</strong> Quy hoạch bảng lưu giấc ngủ, bài tập và vòng bơi trên SQLite sao cho chạy đồng bộ lại nhiều lần vẫn không bị trùng dữ liệu."
-                  data-en="<strong>4-table SQLite database design (ERD):</strong> Structured wellness, workout, and swim tables so repeated syncs never create duplicate records.">
-                <strong>Thiết kế cấu trúc kho dữ liệu (4 bảng):</strong> Quy hoạch bảng lưu giấc ngủ, bài tập và vòng bơi trên SQLite sao cho chạy đồng bộ lại nhiều lần vẫn không bị trùng dữ liệu.
+              <li data-vi="Thiết kế lược đồ <strong>SQLite ERD (4 bảng)</strong> với cơ chế <span class='mono'>UPSERT</span> chống trùng lặp dữ liệu khi đồng bộ lại."
+                  data-en="Designed a <strong>4-table SQLite ERD</strong> with <span class='mono'>UPSERT</span> deduplication so repeated sync runs never duplicate records.">
+                Thiết kế lược đồ <strong>SQLite ERD (4 bảng)</strong> với cơ chế <span class="mono">UPSERT</span> chống trùng lặp dữ liệu khi đồng bộ lại.
               </li>
-              <li data-vi="<strong>Định nghĩa luật xử lý vòng bơi &amp; kết nối AI:</strong> Quy định rõ cách nhận diện khi đồng hồ đếm nhầm nhịp quay đầu ở bể bơi (<code>.FIT</code>) và chuẩn hóa đầu ra dữ liệu cho trợ lý AI đọc chính xác."
-                  data-en="<strong>Swim denoising &amp; AI integration specs:</strong> Defined rules to merge false mid-pool turns in <code>.FIT</code> files and structured 5 AI tool schemas over FastMCP.">
-                <strong>Định nghĩa luật xử lý vòng bơi &amp; kết nối AI:</strong> Quy định rõ cách nhận diện khi đồng hồ đếm nhầm nhịp quay đầu ở bể bơi (<code>.FIT</code>) và chuẩn hóa đầu ra dữ liệu cho trợ lý AI đọc chính xác.
+              <li data-vi="Chuẩn hóa Data Contracts bằng <strong>Pydantic v2</strong>, quy định luật làm sạch nhiễu dữ liệu đầu vào (file cảm biến) và định dạng JSON trả về cho MCP Server."
+                  data-en="Standardized Data Contracts via <strong>Pydantic v2</strong>, defining sensor-file noise filtering rules and MCP Server JSON output schemas.">
+                Chuẩn hóa Data Contracts bằng <strong>Pydantic v2</strong>, quy định luật làm sạch nhiễu dữ liệu đầu vào (file cảm biến) và định dạng JSON trả về cho MCP Server.
               </li>
             </ul>
           </div>
         </div>
       </article>
 
-      <!-- OTHER GITHUB PROJECTS -->
-      <div style="margin-top: 8px;">
-        <h3 style="font-size: 1.08rem; font-weight: 800; margin-bottom: 10px; color: var(--ink);"
-            data-vi="Các Dự án Thực hành Bổ trợ khác trên GitHub"
-            data-en="Additional Supporting Engineering &amp; QA Repositories">
-          Các Dự án Thực hành Bổ trợ khác trên GitHub
-        </h3>
-        <div class="mini-repos">
-          <div class="mini-card">
-            <div>
-              <h4>📦 food-manager-app</h4>
-              <p data-vi="Ứng dụng quản lý kho thực phẩm (React Native + TypeScript + SQLite) hoạt động offline với hàng đợi đồng bộ SYNCED/PENDING và kiểm thử giá trị biên tồn kho (Min <= Max)."
-                 data-en="Offline-first React Native + TypeScript + SQLite inventory app with SYNCED/PENDING reconciliation queue and stock boundary tests.">
-                Ứng dụng quản lý kho thực phẩm (React Native + TypeScript + SQLite) hoạt động offline với hàng đợi đồng bộ SYNCED/PENDING và kiểm thử giá trị biên tồn kho (Min &lt;= Max).
-              </p>
-            </div>
-            <a class="mini-link" href="https://github.com/duynguyen1012/food-manager-app" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      <!-- OTHER PRACTICE PROJECTS -->
+      <h3 class="sub-heading" data-vi="Các dự án thực hành khác trên GitHub" data-en="Other Practice Projects on GitHub">Các dự án thực hành khác trên GitHub</h3>
+      <div class="mini-grid">
+        <div class="mini-card">
+          <div>
+            <h4>food-manager-app</h4>
+            <p data-vi="Ứng dụng quản lý kho (React Native + TypeScript + SQLite) chạy offline với hàng đợi đồng bộ SYNCED/PENDING và kiểm thử giá trị biên tồn kho (Min &le; Max)."
+               data-en="Offline-first React Native + TypeScript + SQLite inventory app with SYNCED/PENDING sync queue and stock boundary checks (Min &le; Max).">
+              Ứng dụng quản lý kho (React Native + TypeScript + SQLite) chạy offline với hàng đợi đồng bộ SYNCED/PENDING và kiểm thử giá trị biên tồn kho (Min &le; Max).
+            </p>
           </div>
-          <div class="mini-card">
-            <div>
-              <h4>📚 course-manager-app</h4>
-              <p data-vi="Ứng dụng danh mục khóa học (React Native / Expo) kết nối REST API Categories → Courses, đi kèm kiểm thử tự động ràng buộc khóa ngoại và đủ 3 trạng thái giao diện Loading / Empty / Error."
-                 data-en="React Native course catalog backed by a Categories/Courses REST API with automated foreign-key contract checks and Loading/Empty/Error UI tests.">
-                Ứng dụng danh mục khóa học (React Native / Expo) kết nối REST API Categories → Courses, đi kèm kiểm thử tự động ràng buộc khóa ngoại và đủ 3 trạng thái giao diện Loading / Empty / Error.
-              </p>
-            </div>
-            <a class="mini-link" href="https://github.com/duynguyen1012/course-manager-app" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          <a class="mini-link" href="https://github.com/duynguyen1012/food-manager-app" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
+        </div>
+
+        <div class="mini-card">
+          <div>
+            <h4>course-manager-app</h4>
+            <p data-vi="Ứng dụng danh mục khóa học (React Native / Expo) kết nối REST API Categories → Courses, kiểm thử ràng buộc khóa ngoại và 3 trạng thái Loading / Empty / Error."
+               data-en="React Native course catalog backed by a Categories/Courses REST API with foreign-key CI checks and Loading/Empty/Error UI tests.">
+              Ứng dụng danh mục khóa học (React Native / Expo) kết nối REST API Categories → Courses, kiểm thử ràng buộc khóa ngoại và 3 trạng thái Loading / Empty / Error.
+            </p>
           </div>
-          <div class="mini-card">
-            <div>
-              <h4>🤖 discord-multipurpose-bot</h4>
-              <p data-vi="Bot Discord đa năng viết bằng Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; giới hạn tốc độ."
-                 data-en="Modular Python Discord bot with SQLite transactions, desktop control panel, X-API-Key protected FastAPI endpoint, and Pytest CI suite.">
-                Bot Discord đa năng viết bằng Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; giới hạn tốc độ.
-              </p>
-            </div>
-            <a class="mini-link" href="https://github.com/duynguyen1012/discord-multipurpose-bot" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          <a class="mini-link" href="https://github.com/duynguyen1012/course-manager-app" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
+        </div>
+
+        <div class="mini-card">
+          <div>
+            <h4>discord-multipurpose-bot</h4>
+            <p data-vi="Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; rate-limit."
+               data-en="Modular Python Discord bot with SQLite transactions, desktop panel, X-API-Key FastAPI endpoint, and Pytest CI suite.">
+              Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; rate-limit.
+            </p>
           </div>
+          <a class="mini-link" href="https://github.com/duynguyen1012/discord-multipurpose-bot" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CERTIFICATES GALLERY -->
-  <section class="section section-alt" id="certificates">
+  <!-- CERTIFICATES SECTION (6 COMPACT CARDS) -->
+  <section class="section section-white" id="certificates">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Verified Credentials &amp; Skill Proofs</div>
-        <h2 data-vi="Chứng chỉ Chuyên môn &amp; Đường dẫn Xác thực Trực tuyến"
-            data-en="Professional Certificates &amp; Live Verification Links">
-          Chứng chỉ Chuyên môn &amp; Đường dẫn Xác thực Trực tuyến
+        <h2>
+          <span class="h-accent"></span>
+          <span data-vi="Chứng chỉ &amp; Minh chứng" data-en="Certificates &amp; Verification">Chứng chỉ &amp; Minh chứng</span>
         </h2>
-        <p data-vi="Bấm vào ảnh chứng chỉ để xem kích thước lớn rõ nét, hoặc bấm nút 'Xác thực trên Coursera' để kiểm tra trực tiếp trên hệ thống quốc tế của Coursera."
-           data-en="Click any certificate image to inspect full-screen, or click 'Verify on Coursera' to validate authenticity directly on Coursera.">
-          Bấm vào ảnh chứng chỉ để xem kích thước lớn rõ nét, hoặc bấm nút "Xác thực trên Coursera" để kiểm tra trực tiếp trên hệ thống quốc tế của Coursera.
-        </p>
       </div>
 
       <div class="cert-grid">
-        <!-- CERT 1: GOOGLE AI PRO -->
+        <!-- 1. GOOGLE AI PRO -->
         <article class="cert-card">
           <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-pro.jpg', 'Google AI Professional Certificate (8 Courses) — Duy Duc Nguyen')">
             <img src="assets/cert-google-ai-pro.jpg" alt="Google AI Professional Certificate" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>GOOGLE · PROFESSIONAL CERTIFICATE (8 COURSES)</span>
+              <div class="cert-meta">
+                <span>GOOGLE · 8 COURSES</span>
                 <span class="cert-date">11/2026</span>
               </div>
               <h3>Google AI Professional Certificate</h3>
               <p class="cert-desc"
-                 data-vi="Chương trình chuyên nghiệp gồm 8 khóa học của Google về ứng dụng AI thực chiến trong công việc: từ nghiên cứu yêu cầu, phân tích dữ liệu, soạn thảo tài liệu nghiệp vụ đến xây dựng &amp; triển khai ứng dụng, hoàn thành hơn 20 sản phẩm thực hành (artifacts) và đánh giá chất lượng đầu ra AI có trách nhiệm."
-                 data-en="Comprehensive 8-course Google program covering practical AI workflows across research, requirement analysis, technical writing, data analysis, and app building/deployment, completing 20+ hands-on artifacts and rigorous output evaluation.">
-                Chương trình chuyên nghiệp gồm 8 khóa học của Google về ứng dụng AI thực chiến trong công việc: từ nghiên cứu yêu cầu, phân tích dữ liệu, soạn thảo tài liệu nghiệp vụ đến xây dựng &amp; triển khai ứng dụng, hoàn thành hơn 20 sản phẩm thực hành (artifacts) và đánh giá chất lượng đầu ra AI có trách nhiệm.
+                 data-vi="Ứng dụng AI nghiên cứu yêu cầu, phân tích dữ liệu, soạn tài liệu kỹ thuật và tạo hơn 20 sản phẩm thực hành."
+                 data-en="Applied AI to requirement research, data analysis, technical writing, and 20+ practical workflow artifacts.">
+                Ứng dụng AI nghiên cứu yêu cầu, phân tích dữ liệu, soạn tài liệu kỹ thuật và tạo hơn 20 sản phẩm thực hành.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">AI Fundamentals</span>
-                <span class="course-pill">Brainstorming &amp; Planning</span>
-                <span class="course-pill">Research &amp; Insights</span>
-                <span class="course-pill">Writing &amp; Communicating</span>
-                <span class="course-pill">Data Analysis</span>
-                <span class="course-pill">App Building &amp; Deployment</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: 2YOQD0O9M74P</span>
-              <a class="verify-link" href="https://coursera.org/verify/professional-cert/2YOQD0O9M74P" target="_blank" rel="noopener">
-                ✓ <span data-vi="Xác thực ↗" data-en="Verify ↗">Xác thực ↗</span>
+              <a class="verify-btn" href="https://coursera.org/verify/professional-cert/2YOQD0O9M74P" target="_blank" rel="noopener">
+                <span data-vi="Xác thực &nearr;" data-en="Verify &nearr;">Xác thực &nearr;</span>
               </a>
             </div>
           </div>
         </article>
 
-        <!-- CERT 2: GOOGLE AI ESSENTIALS -->
+        <!-- 2. GOOGLE AI ESSENTIALS -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-essentials.jpg', 'Google AI Essentials Specialization (5 Courses) — Duy Duc Nguyen')">
-            <img src="assets/cert-google-ai-essentials.jpg" alt="Google AI Essentials Specialization" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-essentials.jpg', 'Google AI Essentials (5 Courses) — Duy Duc Nguyen')">
+            <img src="assets/cert-google-ai-essentials.jpg" alt="Google AI Essentials" loading="lazy" />
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>GOOGLE · SPECIALIZATION (5 COURSES)</span>
+              <div class="cert-meta">
+                <span>GOOGLE · 5 COURSES</span>
                 <span class="cert-date">08/2026</span>
               </div>
               <h3>Google AI Essentials</h3>
               <p class="cert-desc"
-                 data-vi="Chương trình 5 khóa học của Google giúp thành thạo cách đặt câu lệnh (Prompting) chuẩn xác, tóm tắt tài liệu kỹ thuật, tối ưu năng suất làm việc hàng ngày và nhận diện rủi ro/sai lệch để sử dụng AI an toàn, có trách nhiệm."
-                 data-en="5-course Google Specialization building practical fluency in clear prompting, summarizing technical content, boosting daily workflow productivity, and identifying AI bias for responsible usage.">
-                Chương trình 5 khóa học của Google giúp thành thạo cách đặt câu lệnh (Prompting) chuẩn xác, tóm tắt tài liệu kỹ thuật, tối ưu năng suất làm việc hàng ngày và nhận diện rủi ro/sai lệch để sử dụng AI an toàn, có trách nhiệm.
+                 data-vi="Viết Prompt chuẩn xác, tóm tắt tài liệu kỹ thuật và kiểm soát sai lệch khi dùng AI trong công việc."
+                 data-en="Structured prompting, technical document summarization, and bias checks for responsible AI usage.">
+                Viết Prompt chuẩn xác, tóm tắt tài liệu kỹ thuật và kiểm soát sai lệch khi dùng AI trong công việc.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">Introduction to AI</span>
-                <span class="course-pill">Maximize Productivity</span>
-                <span class="course-pill">Art of Prompting</span>
-                <span class="course-pill">Use AI Responsibly</span>
-                <span class="course-pill">Stay Ahead of AI</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: 2ZUYYBAK10OS</span>
-              <a class="verify-link" href="https://www.coursera.org/account/accomplishments/specialization/2ZUYYBAK10OS" target="_blank" rel="noopener">
-                ✓ <span data-vi="Xác thực ↗" data-en="Verify ↗">Xác thực ↗</span>
+              <a class="verify-btn" href="https://www.coursera.org/account/accomplishments/specialization/2ZUYYBAK10OS" target="_blank" rel="noopener">
+                <span data-vi="Xác thực &nearr;" data-en="Verify &nearr;">Xác thực &nearr;</span>
               </a>
             </div>
           </div>
         </article>
 
-        <!-- CERT 3: GOOGLE AGILE ESSENTIALS -->
+        <!-- 3. GOOGLE AGILE ESSENTIALS -->
         <article class="cert-card">
           <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-agile.jpg', 'Google Agile Essentials Specialization (3 Courses) — Duy Duc Nguyen')">
             <img src="assets/cert-google-agile.jpg" alt="Google Agile Essentials Specialization" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>GOOGLE · SPECIALIZATION (3 COURSES)</span>
+              <div class="cert-meta">
+                <span>GOOGLE · 3 COURSES</span>
                 <span class="cert-date">12/2026</span>
               </div>
               <h3>Google Agile Essentials Specialization</h3>
               <p class="cert-desc"
-                 data-vi="Chuyên ngành 3 khóa học của Google đào tạo bài bản về quản trị dự án Agile &amp; khung làm việc Scrum: thực hành xây dựng Product Backlog, Sprint Backlog, ước lượng khối lượng công việc (Estimation), lập kế hoạch Sprint, điều phối Sprint Retrospective và đo lường hiệu suất đội nhóm phần mềm."
-                 data-en="3-course Google Specialization in Agile Project Management and Scrum execution: hands-on creation of Product &amp; Sprint Backlogs, story estimation, Sprint Planning, Sprint Retrospectives, and team velocity tracking.">
-                Chuyên ngành 3 khóa học của Google đào tạo bài bản về quản trị dự án Agile &amp; khung làm việc Scrum: thực hành xây dựng Product Backlog, Sprint Backlog, ước lượng khối lượng công việc (Estimation), lập kế hoạch Sprint, điều phối Sprint Retrospective và đo lường hiệu suất đội nhóm phần mềm.
+                 data-vi="Xây dựng Product/Sprint Backlog, ước lượng độ lớn Story, lập kế hoạch Sprint và chạy Retrospective."
+                 data-en="Built Product/Sprint Backlogs, estimated stories, planned Sprints, and ran Retrospectives in Scrum.">
+                Xây dựng Product/Sprint Backlog, ước lượng độ lớn Story, lập kế hoạch Sprint và chạy Retrospective.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">Foundations of Agile PM</span>
-                <span class="course-pill">Implement Scrum Framework</span>
-                <span class="course-pill">Product &amp; Sprint Backlogs</span>
-                <span class="course-pill">Estimation &amp; Retrospectives</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: 84FOYAVJXOWV</span>
-              <a class="verify-link" href="https://coursera.org/verify/specialization/84FOYAVJXOWV" target="_blank" rel="noopener">
-                ✓ <span data-vi="Xác thực ↗" data-en="Verify ↗">Xác thực ↗</span>
+              <a class="verify-btn" href="https://coursera.org/verify/specialization/84FOYAVJXOWV" target="_blank" rel="noopener">
+                <span data-vi="Xác thực &nearr;" data-en="Verify &nearr;">Xác thực &nearr;</span>
               </a>
             </div>
           </div>
         </article>
 
-        <!-- CERT 4: JIRA AUTOMATION -->
+        <!-- 4. JIRA AUTOMATION -->
         <article class="cert-card">
           <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-automation.jpg', 'Automate tasks and processes with Jira — Duy Duc Nguyen')">
             <img src="assets/cert-jira-automation.jpg" alt="Automate tasks and processes with Jira" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>COURSERA PROJECT CERTIFICATE</span>
+              <div class="cert-meta">
+                <span>COURSERA PROJECT</span>
                 <span class="cert-date">12/2026</span>
               </div>
               <h3>Automate tasks and processes with Jira</h3>
               <p class="cert-desc"
-                 data-vi="Thực hành thiết lập quy tắc tự động hóa (Jira Automation Rules) với bộ ba Trigger – Condition – Action: tự động khởi tạo Sub-tasks, đồng bộ trạng thái giữa Epic/Story/Bug và tự động phân công người phụ trách khi chuyển bước kiểm thử (QA Testing)."
-                 data-en="Hands-on configuration of Jira Automation rules (Triggers, Conditions, Actions) to auto-generate sub-tasks, synchronize parent/child issue statuses, and route tickets seamlessly across Dev and QA stages.">
-                Thực hành thiết lập quy tắc tự động hóa (Jira Automation Rules) với bộ ba Trigger – Condition – Action: tự động khởi tạo Sub-tasks, đồng bộ trạng thái giữa Epic/Story/Bug và tự động phân công người phụ trách khi chuyển bước kiểm thử (QA Testing).
+                 data-vi="Cấu hình quy tắc Jira Automation tự tạo Sub-task, đồng bộ trạng thái Issue và phân công kiểm thử."
+                 data-en="Configured Jira Automation rules to auto-create sub-tasks, sync statuses, and route QA tickets.">
+                Cấu hình quy tắc Jira Automation tự tạo Sub-task, đồng bộ trạng thái Issue và phân công kiểm thử.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">Jira Cloud</span>
-                <span class="course-pill">Workflow Automation</span>
-                <span class="course-pill">Issue Lifecycle &amp; QA Routing</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: 96LYQWHT7C5P</span>
-              <a class="verify-link" href="https://coursera.org/verify/96LYQWHT7C5P" target="_blank" rel="noopener">
-                ✓ <span data-vi="Xác thực ↗" data-en="Verify ↗">Xác thực ↗</span>
+              <a class="verify-btn" href="https://coursera.org/verify/96LYQWHT7C5P" target="_blank" rel="noopener">
+                <span data-vi="Xác thực &nearr;" data-en="Verify &nearr;">Xác thực &nearr;</span>
               </a>
             </div>
           </div>
         </article>
 
-        <!-- CERT 5: JIRA ROADMAPS -->
+        <!-- 5. JIRA ROADMAPS -->
         <article class="cert-card">
           <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-roadmaps.jpg', 'How to use roadmaps in Jira — Duy Duc Nguyen')">
             <img src="assets/cert-jira-roadmaps.jpg" alt="How to use roadmaps in Jira" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>COURSERA PROJECT CERTIFICATE</span>
+              <div class="cert-meta">
+                <span>COURSERA PROJECT</span>
                 <span class="cert-date">12/2026</span>
               </div>
               <h3>How to use roadmaps in Jira</h3>
               <p class="cert-desc"
-                 data-vi="Thực hành xây dựng lộ trình sản phẩm (Jira Timeline / Roadmaps) trong dự án Agile: phân rã mục tiêu lớn thành các Epics &amp; User Stories, thiết lập mối quan hệ phụ thuộc (Dependencies) giữa các tính năng và theo dõi tiến độ bàn giao theo từng Sprint."
-                 data-en="Practical Agile release planning in Jira Roadmaps: structuring Epics and child User Stories, mapping cross-team issue dependencies, and tracking Sprint delivery milestones.">
-                Thực hành xây dựng lộ trình sản phẩm (Jira Timeline / Roadmaps) trong dự án Agile: phân rã mục tiêu lớn thành các Epics &amp; User Stories, thiết lập mối quan hệ phụ thuộc (Dependencies) giữa các tính năng và theo dõi tiến độ bàn giao theo từng Sprint.
+                 data-vi="Lập lộ trình Jira Roadmaps, chia nhỏ Epic thành User Story và theo dõi phụ thuộc tiến độ Sprint."
+                 data-en="Structured Jira Roadmaps, decomposed Epics into User Stories, and mapped Sprint dependencies.">
+                Lập lộ trình Jira Roadmaps, chia nhỏ Epic thành User Story và theo dõi phụ thuộc tiến độ Sprint.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">Jira Roadmaps</span>
-                <span class="course-pill">Epic &amp; Story Hierarchy</span>
-                <span class="course-pill">Dependency Mapping</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: O7339KKXYKES</span>
-              <a class="verify-link" href="https://coursera.org/verify/O7339KKXYKES" target="_blank" rel="noopener">
-                ✓ <span data-vi="Xác thực ↗" data-en="Verify ↗">Xác thực ↗</span>
+              <a class="verify-btn" href="https://coursera.org/verify/O7339KKXYKES" target="_blank" rel="noopener">
+                <span data-vi="Xác thực &nearr;" data-en="Verify &nearr;">Xác thực &nearr;</span>
               </a>
             </div>
           </div>
         </article>
 
-        <!-- CERT 6: TOEIC OFFICIAL SCORE CERTIFICATE -->
+        <!-- 6. TOEIC 510 -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Listening & Reading Official Score Certificate (510/990) — Nguyen Duc Duy')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Official Score Certificate (510/990) — Nguyen Duc Duy')">
             <img src="assets/cert-toeic-510.jpg" alt="ETS TOEIC Official Score Certificate 510" loading="lazy" />
-            <span class="zoom-hint" data-vi="🔍 Phóng to" data-en="🔍 Zoom">🔍 Phóng to</span>
+            <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
           <div class="cert-body">
             <div>
-              <div class="cert-issuer-row">
-                <span>ETS / IIG VIETNAM · OFFICIAL SCORE CERTIFICATE</span>
+              <div class="cert-meta">
+                <span>ETS / IIG VIETNAM</span>
                 <span class="cert-date">11/2025 – 11/2027</span>
               </div>
-              <h3>TOEIC Listening &amp; Reading — 510 / 990</h3>
+              <h3>TOEIC Listening &amp; Reading — 510</h3>
               <p class="cert-desc"
-                 data-vi="Chứng chỉ năng lực tiếng Anh chính thức do ETS / IIG Việt Nam cấp (Listening: 270/495, Reading: 240/495). Đọc hiểu tốt tài liệu đặc tả kỹ thuật, tài liệu RESTful API, thuật ngữ kiểm thử ISTQB / Agile và biên soạn README/SRS song ngữ."
-                 data-en="Official ETS / IIG Vietnam English Proficiency Score Certificate (Listening: 270/495, Reading: 240/495). Proficient in reading English technical specs, RESTful API documentation, ISTQB/Agile terminology, and bilingual docs.">
-                Chứng chỉ năng lực tiếng Anh chính thức do ETS / IIG Việt Nam cấp (Listening: 270/495, Reading: 240/495). Đọc hiểu tốt tài liệu đặc tả kỹ thuật, tài liệu RESTful API, thuật ngữ kiểm thử ISTQB / Agile và biên soạn README/SRS song ngữ.
+                 data-vi="Listening 270/495 · Reading 240/495. Đọc hiểu tài liệu kỹ thuật, đặc tả API và viết SRS/README song ngữ."
+                 data-en="Listening 270/495 · Reading 240/495. Reads technical specs, API docs, and authors bilingual SRS/QA docs.">
+                Listening 270/495 · Reading 240/495. Đọc hiểu tài liệu kỹ thuật, đặc tả API và viết SRS/README song ngữ.
               </p>
-              <div class="course-pills">
-                <span class="course-pill">Listening: 270</span>
-                <span class="course-pill">Reading: 240</span>
-                <span class="course-pill">Valid: 19/11/2025 – 19/11/2027</span>
-              </div>
             </div>
-            <div class="cert-footer">
+            <div class="cert-foot">
               <span class="cert-id">ID: 001206010048</span>
-              <span class="verify-link" style="cursor:pointer;" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Official Score Certificate (510/990) — Nguyen Duc Duy')">
-                🔍 <span data-vi="Xem ảnh gốc" data-en="View Full Scan">Xem ảnh gốc</span>
-              </span>
+              <button type="button" class="verify-btn" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Official Score Certificate (510/990)')">
+                <span data-vi="Xem ảnh gốc" data-en="View Scan">Xem ảnh gốc</span>
+              </button>
             </div>
           </div>
         </article>
@@ -1456,70 +1509,53 @@
     </div>
   </section>
 
-  <!-- SKILLS MATRIX -->
+  <!-- COMPACT SKILLS CHIPS SECTION -->
   <section class="section" id="skills">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Core Competencies</div>
-        <h2 data-vi="Hệ thống Kỹ năng Kiểm thử (QA) &amp; Phân tích Nghiệp vụ (BA)"
-            data-en="QA Testing, Business Analysis &amp; Engineering Stack">
-          Hệ thống Kỹ năng Kiểm thử (QA) &amp; Phân tích Nghiệp vụ (BA)
+        <h2>
+          <span class="h-accent"></span>
+          <span data-vi="Kỹ năng chuyên môn" data-en="Technical &amp; Domain Skills">Kỹ năng chuyên môn</span>
         </h2>
       </div>
 
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3 data-vi="🧪 Kiểm thử Phần mềm (QA / Tester)" data-en="🧪 Software Testing &amp; QA">🧪 Kiểm thử Phần mềm (QA / Tester)</h3>
-          <ul>
-            <li data-vi="<strong>Thiết kế Test Case:</strong> Phân vùng tương đương (EP), Giá trị biên (BVA), Bảng quyết định (Decision Table), Chuyển đổi trạng thái."
-                data-en="<strong>Test Design (ISTQB):</strong> Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Decision Tables, State Transitions.">
-              <strong>Thiết kế Test Case:</strong> Phân vùng tương đương (EP), Giá trị biên (BVA), Bảng quyết định (Decision Table), Chuyển đổi trạng thái.
-            </li>
-            <li data-vi="<strong>Kiểm thử API &amp; Dữ liệu:</strong> Postman, xác thực JSON Schema, HTTP Status Codes, đối chiếu dữ liệu SQL &amp; kiểm thử ngoại lệ mạng (408/429/5xx)."
-                data-en="<strong>API &amp; DB Testing:</strong> Postman, JSON payload &amp; HTTP status validation, SQL data integrity checks, HTTP 408/429/5xx fault testing.">
-              <strong>Kiểm thử API &amp; Dữ liệu:</strong> Postman, xác thực JSON Schema, HTTP Status Codes, đối chiếu dữ liệu SQL &amp; kiểm thử ngoại lệ mạng (408/429/5xx).
-            </li>
-            <li data-vi="<strong>Automation &amp; CI:</strong> Playwright (Chromium E2E), Pytest (Coverage &gt;= 90%), Node Test Runner, GitHub Actions CI, quản lý vòng đời lỗi (Bug Report &amp; RCA trên Jira)."
-                data-en="<strong>Automation &amp; CI:</strong> Playwright (Chromium E2E), Pytest (&gt;= 90% coverage gate), Node Test Runner, GitHub Actions CI, Jira Bug Reporting &amp; RCA.">
-              <strong>Automation &amp; CI:</strong> Playwright (Chromium E2E), Pytest (Coverage &gt;= 90%), Node Test Runner, GitHub Actions CI, quản lý vòng đời lỗi (Bug Report &amp; RCA trên Jira).
-            </li>
-          </ul>
+      <div class="skills-rows">
+        <div class="skill-row-card">
+          <div class="skill-row-title" data-vi="QA / Kiểm thử Phần mềm" data-en="QA / Software Testing">QA / Kiểm thử Phần mềm</div>
+          <div class="chips-wrap">
+            <span class="chip">Manual Testing (EP, BVA, Decision Table)</span>
+            <span class="chip">Playwright E2E</span>
+            <span class="chip">Pytest (Coverage Gate &ge;90%)</span>
+            <span class="chip">RESTful API &amp; Postman</span>
+            <span class="chip">DOM XSS &amp; CSV Injection Testing</span>
+            <span class="chip">Jira Bug Report &amp; RCA</span>
+          </div>
         </div>
 
-        <div class="skill-card">
-          <h3 data-vi="📐 Phân tích Nghiệp vụ (IT BA)" data-en="📐 IT Business Analysis (BA)">📐 Phân tích Nghiệp vụ (IT BA)</h3>
-          <ul>
-            <li data-vi="<strong>Tài liệu Yêu cầu:</strong> Viết SRS, phân tích quy trình As-Is → To-Be, User Stories chuẩn INVEST &amp; Acceptance Criteria theo cú pháp Gherkin (Given/When/Then)."
-                data-en="<strong>Requirements Engineering:</strong> SRS authoring, As-Is → To-Be analysis, INVEST User Stories &amp; Gherkin (Given/When/Then) Acceptance Criteria.">
-              <strong>Tài liệu Yêu cầu:</strong> Viết SRS, phân tích quy trình As-Is → To-Be, User Stories chuẩn INVEST &amp; Acceptance Criteria theo cú pháp Gherkin (Given/When/Then).
-            </li>
-            <li data-vi="<strong>Mô hình hóa Hệ thống:</strong> Sơ đồ ERD, Sequence Diagram, Flowchart, Use Case &amp; State Diagram bằng Mermaid và draw.io."
-                data-en="<strong>System Modeling:</strong> ERD, Sequence, Flowchart, Use Case &amp; State diagrams using Mermaid and draw.io.">
-              <strong>Mô hình hóa Hệ thống:</strong> Sơ đồ ERD, Sequence Diagram, Flowchart, Use Case &amp; State Diagram bằng Mermaid và draw.io.
-            </li>
-            <li data-vi="<strong>Quản trị Agile/Scrum:</strong> Lập Product/Sprint Backlog, Jira Roadmaps, Jira Automation và Ma trận Truy vết Yêu cầu (RTM)."
-                data-en="<strong>Agile/Scrum Delivery:</strong> Product/Sprint Backlogs, Jira Roadmaps, Jira Automation rules, and Requirements Traceability Matrix (RTM).">
-              <strong>Quản trị Agile/Scrum:</strong> Lập Product/Sprint Backlog, Jira Roadmaps, Jira Automation và Ma trận Truy vết Yêu cầu (RTM).
-            </li>
-          </ul>
+        <div class="skill-row-card">
+          <div class="skill-row-title" data-vi="Phân tích Nghiệp vụ (BA)" data-en="Business Analysis (BA)">Phân tích Nghiệp vụ (BA)</div>
+          <div class="chips-wrap">
+            <span class="chip">SRS / Business Rules</span>
+            <span class="chip">As-Is &rarr; To-Be Workflow</span>
+            <span class="chip">INVEST User Stories</span>
+            <span class="chip">Gherkin (Given/When/Then)</span>
+            <span class="chip">ERD · Sequence · Flowchart</span>
+            <span class="chip">Requirements Traceability (RTM)</span>
+            <span class="chip">Agile / Scrum · Jira Roadmaps</span>
+          </div>
         </div>
 
-        <div class="skill-card">
-          <h3 data-vi="💻 Nền tảng Kỹ thuật &amp; CSDL" data-en="💻 Technical &amp; Database Stack">💻 Nền tảng Kỹ thuật &amp; CSDL</h3>
-          <ul>
-            <li data-vi="<strong>Cơ sở dữ liệu:</strong> SQL (SELECT, JOIN, GROUP BY, UPSERT, kiểm tra toàn vẹn dữ liệu trên SQLite &amp; SQL Server)."
-                data-en="<strong>Databases:</strong> SQL (SELECT, JOIN, GROUP BY, idempotent UPSERT, data verification across SQLite &amp; SQL Server).">
-              <strong>Cơ sở dữ liệu:</strong> SQL (SELECT, JOIN, GROUP BY, UPSERT, kiểm tra toàn vẹn dữ liệu trên SQLite &amp; SQL Server).
-            </li>
-            <li data-vi="<strong>Ngôn ngữ &amp; Web:</strong> Python (FastAPI, Pydantic), JavaScript/TypeScript, C# (ASP.NET Core MVC), HTML5/CSS3."
-                data-en="<strong>Languages &amp; Web:</strong> Python (FastAPI, Pydantic), JavaScript/TypeScript, C# (ASP.NET Core MVC), HTML5/CSS3.">
-              <strong>Ngôn ngữ &amp; Web:</strong> Python (FastAPI, Pydantic), JavaScript/TypeScript, C# (ASP.NET Core MVC), HTML5/CSS3.
-            </li>
-            <li data-vi="<strong>Công cụ Cộng tác:</strong> Git/GitHub, Docker cơ bản, Google Sheets, trao đổi đọc hiểu mã nguồn trực tiếp cùng Developer."
-                data-en="<strong>Dev Collaboration:</strong> Git/GitHub, Docker basics, Google Sheets, reading code logic to collaborate smoothly with Developers.">
-              <strong>Công cụ Cộng tác:</strong> Git/GitHub, Docker cơ bản, Google Sheets, trao đổi đọc hiểu mã nguồn trực tiếp cùng Developer.
-            </li>
-          </ul>
+        <div class="skill-row-card">
+          <div class="skill-row-title" data-vi="Kỹ thuật &amp; Công cụ" data-en="Tech Stack &amp; Tools">Kỹ thuật &amp; Công cụ</div>
+          <div class="chips-wrap">
+            <span class="chip mono">SQL (SQLite, SQL Server)</span>
+            <span class="chip mono">Python (FastAPI, Pydantic)</span>
+            <span class="chip mono">JavaScript / TypeScript</span>
+            <span class="chip mono">C# (.NET Core MVC)</span>
+            <span class="chip mono">HTML5 / CSS3</span>
+            <span class="chip mono">Git / GitHub Actions CI</span>
+            <span class="chip mono">Docker · draw.io · Mermaid</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1528,28 +1564,27 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <h3 data-vi="Kết nối cùng Nguyễn Đức Duy" data-en="Let's Connect — Nguyen Duc Duy">Kết nối cùng Nguyễn Đức Duy</h3>
-      <p style="font-size: 0.9rem;"
-         data-vi="Cảm ơn Anh/Chị Nhà tuyển dụng đã dành thời gian xem hồ sơ chi tiết của em!"
-         data-en="Thank you for reviewing my interactive BA &amp; QA portfolio!">
-        Cảm ơn Anh/Chị Nhà tuyển dụng đã dành thời gian xem hồ sơ chi tiết của em!
+      <p class="footer-title"
+         data-vi="Liên hệ trao đổi công việc hoặc xem thêm tài liệu chi tiết dự án:"
+         data-en="Get in touch or explore detailed project documentation:">
+        Liên hệ trao đổi công việc hoặc xem thêm tài liệu chi tiết dự án:
       </p>
       <div class="footer-links">
-        <a href="tel:0366104176">📞 0366 104 176</a>
-        <a href="mailto:duyndpht@gmail.com">✉️ duyndpht@gmail.com</a>
-        <a href="https://github.com/duynguyen1012" target="_blank" rel="noopener">💻 github.com/duynguyen1012</a>
-        <a href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">🔗 linkedin.com/in/ducduynguyen1012</a>
+        <a href="tel:0366104176">0366 104 176</a>
+        <a href="mailto:duyndpht@gmail.com">duyndpht@gmail.com</a>
+        <a href="https://github.com/duynguyen1012" target="_blank" rel="noopener">github.com/duynguyen1012</a>
+        <a href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">linkedin.com/in/ducduynguyen1012</a>
       </div>
-      <div style="font-size: 0.78rem; color: #94A3B8;">
-        © 2026 Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · CMC University IT (2024 – 2027)
+      <div class="footer-meta">
+        Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · CMC University IT (2024–2027)
       </div>
     </div>
   </footer>
 
-  <!-- IMAGE LIGHTBOX MODAL -->
+  <!-- LIGHTBOX -->
   <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
     <div class="lightbox-inner">
-      <button type="button" class="lightbox-close" onclick="closeLightbox(event)">✕ Đóng / Close</button>
+      <button type="button" class="lightbox-close" onclick="closeLightbox(event)">✕ Đóng</button>
       <img id="lightbox-img" src="" alt="Preview" />
       <div class="lightbox-cap" id="lightbox-cap"></div>
     </div>
@@ -1566,11 +1601,50 @@
       try { localStorage.setItem('ndd_portfolio_lang', lang); } catch (e) {}
     }
 
+    function copyContact(value, btn) {
+      const tag = btn.querySelector('.copy-tag');
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+      const doneText = lang === 'en' ? 'Copied' : 'Đã chép';
+      const idleText = lang === 'en' ? 'Copy' : 'Sao chép';
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).catch(() => {});
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = value;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      tag.textContent = doneText;
+      tag.classList.add('copied');
+      setTimeout(() => {
+        tag.textContent = idleText;
+        tag.classList.remove('copied');
+      }, 1600);
+    }
+
+    function syncDots(track, dotsId) {
+      const dots = document.querySelectorAll('#' + dotsId + ' .c-dot');
+      if (!dots.length) return;
+      const slideWidth = track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width + 12 : 1;
+      const idx = Math.min(dots.length - 1, Math.max(0, Math.round(track.scrollLeft / slideWidth)));
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    }
+
+    function scrollSlide(trackId, idx) {
+      const track = document.getElementById(trackId);
+      if (!track || !track.firstElementChild) return;
+      const slideWidth = track.firstElementChild.getBoundingClientRect().width + 12;
+      track.scrollTo({ left: idx * slideWidth, behavior: 'smooth' });
+    }
+
     function openLightbox(src, caption) {
-      const lb = document.getElementById('lightbox');
       document.getElementById('lightbox-img').src = src;
       document.getElementById('lightbox-cap').textContent = caption || '';
-      lb.classList.add('open');
+      document.getElementById('lightbox').classList.add('open');
     }
 
     function closeLightbox(e) {
