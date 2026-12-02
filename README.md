@@ -38,3 +38,5 @@ I like turning vague feature ideas into clear requirements, digging into boundar
 - **Development:** `Python`, `SQL (SQLite)`, `JavaScript / TypeScript`, `HTML / CSS`, `FastAPI`, `Chart.js`, `Leaflet`, `Git`
 
 Live apps to try in the browser: [Biometric Dashboard](https://duynguyen1012.github.io/biometric-etl/) · [Vietnam Travel Planner](https://duynguyen1012.github.io/vietnam-travel-planner/) · [Live QA Runner](https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html)
+
+**Contact:** [duyndpht@gmail.com](mailto:duyndpht@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ducduynguyen1012)
