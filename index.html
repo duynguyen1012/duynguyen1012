@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nguyễn Đức Duy — QA/Tester &amp; Business Analyst Portfolio</title>
   <meta name="description" content="Hồ sơ dự án, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực của Nguyễn Đức Duy — Thực tập sinh QA/Tester & Business Analyst." />
+  <meta property="og:title" content="Nguyễn Đức Duy — QA/Tester & Business Analyst Portfolio" />
+  <meta property="og:description" content="CV song ngữ, 2 dự án web/data live kèm bộ test Playwright E2E, Pytest CI (91–99.5% coverage), đặc tả SRS/ERD/RTM và 6 chứng chỉ quốc tế." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://duynguyen1012.github.io/duynguyen1012/assets/avatar.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -38,6 +43,16 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 64px;
+    }
+
+    section[id] {
+      scroll-margin-top: 64px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cobalt);
+      outline-offset: 2px;
     }
 
     body {
@@ -110,6 +125,7 @@
       color: #CBD5E1;
     }
 
+    .nav-links a.active,
     .nav-links a:hover {
       color: #FFFFFF;
     }
@@ -855,7 +871,7 @@
       backdrop-filter: blur(5px);
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 52px 16px 20px;
     }
 
     .lightbox.open {
@@ -871,9 +887,10 @@
 
     .lightbox-inner img {
       max-width: 100%;
-      max-height: 80vh;
+      max-height: 76vh;
       border-radius: 8px;
       background: #FFFFFF;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
     .lightbox-cap {
@@ -1017,15 +1034,17 @@
 
           <div class="hero-actions">
             <a class="btn btn-cobalt" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_VN.pdf" target="_blank" rel="noopener">
-              📄 <span data-vi="Xem CV Tiếng Việt" data-en="Vietnamese CV (PDF)">Xem CV Tiếng Việt</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span data-vi="Xem CV Tiếng Việt" data-en="Vietnamese CV (PDF)">Xem CV Tiếng Việt</span>
             </a>
             <a class="btn btn-dark-ghost" href="assets/NguyenDucDuy_Intern_BA_Tester_CV_EN.pdf" target="_blank" rel="noopener">
-              🌐 <span data-vi="Xem CV Tiếng Anh" data-en="English CV (PDF)">Xem CV Tiếng Anh</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span data-vi="Xem CV Tiếng Anh" data-en="English CV (PDF)">Xem CV Tiếng Anh</span>
             </a>
             <a class="btn btn-dark-ghost" href="https://github.com/duynguyen1012" target="_blank" rel="noopener">
               GitHub
             </a>
-            <a class="btn btn-dark-ghost" href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">
+            <a class="btn btn-dark-ghost" href="https://www.linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">
               LinkedIn
             </a>
           </div>
@@ -1047,22 +1066,22 @@
       <div class="kpi-grid">
         <div class="kpi-card">
           <div class="kpi-num">65+</div>
-          <div class="kpi-label" data-vi="Kịch bản Test Tự động CI" data-en="Automated CI Test Cases">Kịch bản Test Tự động CI</div>
+          <div class="kpi-label" data-vi="Kịch bản test tự động CI" data-en="Automated CI Test Cases">Kịch bản test tự động CI</div>
           <div class="kpi-sub mono">Playwright E2E + Pytest + Node</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-num">91% – 99.5%</div>
-          <div class="kpi-label" data-vi="Độ phủ Kiểm thử Logic Cốt lõi" data-en="Core Logic Test Coverage">Độ phủ Kiểm thử Logic Cốt lõi</div>
-          <div class="kpi-sub" data-vi="Tự động chặn CI nếu dưới 90%" data-en="Auto-blocks CI below 90%">Tự động chặn CI nếu dưới 90%</div>
+          <div class="kpi-label" data-vi="Độ phủ kiểm thử logic cốt lõi" data-en="Core Logic Test Coverage">Độ phủ kiểm thử logic cốt lõi</div>
+          <div class="kpi-sub" data-vi="Chặn CI tự động nếu dưới 90%" data-en="CI gate fails below 90%">Chặn CI tự động nếu dưới 90%</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-num">2 Live Apps</div>
-          <div class="kpi-label" data-vi="Hệ thống Thực tế Đang Chạy" data-en="Live Deployed Web Systems">Hệ thống Thực tế Đang Chạy</div>
+          <div class="kpi-label" data-vi="Ứng dụng web đang chạy" data-en="Live Deployed Web Apps">Ứng dụng web đang chạy</div>
           <div class="kpi-sub" data-vi="Kèm SRS, ERD, Sequence &amp; RTM" data-en="With SRS, ERD, Sequence &amp; RTM">Kèm SRS, ERD, Sequence &amp; RTM</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-num">06</div>
-          <div class="kpi-label" data-vi="Chứng chỉ Quốc tế &amp; TOEIC 510" data-en="Verified Certs &amp; TOEIC 510">Chứng chỉ Quốc tế &amp; TOEIC 510</div>
+          <div class="kpi-label" data-vi="Chứng chỉ xác thực &amp; TOEIC 510" data-en="Verified Certs &amp; TOEIC 510">Chứng chỉ xác thực &amp; TOEIC 510</div>
           <div class="kpi-sub" data-vi="Google AI, Agile, Jira &amp; ETS TOEIC" data-en="Google AI, Agile, Jira &amp; ETS TOEIC">Google AI, Agile, Jira &amp; ETS TOEIC</div>
         </div>
       </div>
@@ -1100,10 +1119,10 @@
           </div>
           <div class="proj-links">
             <a class="btn btn-cobalt" href="https://duynguyen1012.github.io/vietnam-travel-planner/" target="_blank" rel="noopener">
-              <span data-vi="Mở Web Chạy Thật" data-en="Live Web App">Mở Web Chạy Thật</span>
+              <span data-vi="Mở web chạy thật" data-en="Live Web App">Mở web chạy thật</span>
             </a>
             <a class="btn btn-light-outline" href="https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html" target="_blank" rel="noopener">
-              <span data-vi="Chạy Test Trực tiếp" data-en="Live QA Runner">Chạy Test Trực tiếp</span>
+              <span data-vi="Chạy test trực tiếp" data-en="Live QA Runner">Chạy test trực tiếp</span>
             </a>
             <a class="btn btn-light-outline" href="https://github.com/duynguyen1012/vietnam-travel-planner" target="_blank" rel="noopener">
               GitHub
@@ -1120,21 +1139,21 @@
         <!-- HORIZONTAL SCROLL-SNAP GALLERY -->
         <div class="carousel-wrap">
           <div class="carousel-track" id="travel-carousel" onscroll="syncDots(this, 'travel-dots')">
-            <div class="shot-slide" onclick="openLightbox('assets/travel-home.jpg', 'Vietnam Travel Planner — Bản đồ Leaflet & thời tiết Open-Meteo')">
+            <div class="shot-slide" onclick="openLightbox('assets/travel-home.jpg', 'Vietnam Travel Planner — Bản đồ Leaflet &amp; thời tiết Open-Meteo', 'Vietnam Travel Planner — Leaflet map &amp; Open-Meteo weather')">
               <img src="assets/travel-home.jpg" alt="Leaflet Map & Open-Meteo Weather" loading="lazy" />
               <div class="shot-foot">
                 <span data-vi="Bản đồ Leaflet &amp; Thời tiết" data-en="Leaflet Map &amp; Weather">Bản đồ Leaflet &amp; Thời tiết</span>
                 <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
               </div>
             </div>
-            <div class="shot-slide" onclick="openLightbox('assets/travel-planner.jpg', 'Smart Planner — Đổi 5 ngoại tệ & chia tiền nhóm Splitwise')">
+            <div class="shot-slide" onclick="openLightbox('assets/travel-planner.jpg', 'Smart Planner — Quy đổi 5 ngoại tệ &amp; chia tiền nhóm Splitwise', 'Smart Planner — 5-currency converter &amp; Splitwise debt split')">
               <img src="assets/travel-planner.jpg" alt="Multi-Currency & Splitwise Settlement" loading="lazy" />
               <div class="shot-foot">
                 <span data-vi="Đổi 5 ngoại tệ &amp; Chia tiền" data-en="5-Currency &amp; Debt Split">Đổi 5 ngoại tệ &amp; Chia tiền</span>
                 <span class="zoom-chip" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
               </div>
             </div>
-            <div class="shot-slide" onclick="openLightbox('assets/travel-qa-hub.jpg', 'QA Runner — Chạy 22 kiểm thử tự động ngay trên trình duyệt')">
+            <div class="shot-slide" onclick="openLightbox('assets/travel-qa-hub.jpg', 'QA Runner — Bộ kiểm thử tự động chạy ngay trên trình duyệt', 'QA Runner — In-browser automated test suite')">
               <img src="assets/travel-qa-hub.jpg" alt="In-Browser QA Runner" loading="lazy" />
               <div class="shot-foot">
                 <span data-vi="QA Runner &amp; Bug Reports" data-en="QA Runner &amp; Bug Reports">QA Runner &amp; Bug Reports</span>
@@ -1164,9 +1183,9 @@
                   data-en="<span class='mono'>12</span> <strong>Playwright E2E</strong> scenarios verifying CRUD, Undo, Splitwise settlement, DOM XSS &amp; CSV Formula Injection guards, and <span class='mono'>390px</span> mobile layout.">
                 <span class="mono">12</span> kịch bản <strong>Playwright E2E</strong> kiểm thử CRUD, Undo, chia tiền Splitwise, chống DOM XSS &amp; CSV Formula Injection và giao diện mobile <span class="mono">390px</span>.
               </li>
-              <li data-vi="Lập và xử lý triệt để <span class='mono'>8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA)."
+              <li data-vi="Ghi nhận và xử lý <span class='mono'>8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA)."
                   data-en="Documented and resolved <span class='mono'>8</span> Jira-standard Bug Reports with Root Cause Analysis (RCA).">
-                Lập và xử lý triệt để <span class="mono">8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA).
+                Ghi nhận và xử lý <span class="mono">8</span> Bug Reports chuẩn Jira kèm phân tích nguyên nhân gốc (RCA).
               </li>
             </ul>
           </div>
@@ -1234,7 +1253,7 @@
 
         <div class="carousel-wrap">
           <div class="carousel-track">
-            <div class="shot-slide single-wide" onclick="openLightbox('assets/biometric-dashboard.jpg', 'Biometric & Multi-Sport Dashboard — Điểm Readiness (0–100), phân bổ 5 vùng nhịp tim & đường cong tải vận động 60 ngày')">
+            <div class="shot-slide single-wide" onclick="openLightbox('assets/biometric-dashboard.jpg', 'Biometric &amp; Multi-Sport Dashboard — Điểm Readiness (0–100), vùng nhịp tim &amp; tải vận động 60 ngày', 'Biometric &amp; Multi-Sport Dashboard — Readiness score (0–100), HR zones &amp; 60-day training load')">
               <img src="assets/biometric-dashboard.jpg" alt="Biometric & Multi-Sport Live Analytics Dashboard" loading="lazy" />
               <div class="shot-foot">
                 <span data-vi="FastAPI Dashboard — Readiness &amp; Tải vận động 60 ngày" data-en="FastAPI Dashboard — Readiness &amp; 60-Day Training Load">FastAPI Dashboard — Readiness &amp; Tải vận động 60 ngày</span>
@@ -1248,11 +1267,12 @@
           <div class="pillar-box">
             <h4>
               <span data-vi="Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)" data-en="Data &amp; Reliability QA">Kiểm thử Dữ liệu &amp; Độ tin cậy (QA)</span>
+              <a href="https://github.com/duynguyen1012/biometric-etl/tree/main/tests" target="_blank" rel="noopener" data-vi="Bộ Test Pytest ↗" data-en="Pytest Suite ↗">Bộ Test Pytest ↗</a>
             </h4>
             <ul>
-              <li data-vi="<span class='mono'>29</span> bài test tự động Pytest (<strong class='mono'>91%</strong> coverage, tự động chặn CI nếu dưới <strong class='mono'>90%</strong>) cùng kịch bản chạy thử E2E <span class='mono'>70</span> ngày dữ liệu giả lập."
-                  data-en="<span class='mono'>29</span> Pytest unit &amp; integration tests (<strong class='mono'>91%</strong> coverage, auto-blocking CI below <strong class='mono'>90%</strong>) plus a <span class='mono'>70</span>-day simulated E2E pipeline run.">
-                <span class="mono">29</span> bài test tự động Pytest (<strong class="mono">91%</strong> coverage, tự động chặn CI nếu dưới <strong class="mono">90%</strong>) cùng kịch bản chạy thử E2E <span class="mono">70</span> ngày dữ liệu giả lập.
+              <li data-vi="<span class='mono'>29</span> bài test Pytest (<strong class='mono'>91%</strong> coverage, chặn CI nếu dưới <strong class='mono'>90%</strong>) cùng kịch bản E2E chạy qua <span class='mono'>70</span> ngày dữ liệu giả lập."
+                  data-en="<span class='mono'>29</span> Pytest unit &amp; integration tests (<strong class='mono'>91%</strong> coverage, CI gate below <strong class='mono'>90%</strong>) plus a <span class='mono'>70</span>-day simulated E2E pipeline run.">
+                <span class="mono">29</span> bài test Pytest (<strong class="mono">91%</strong> coverage, chặn CI nếu dưới <strong class="mono">90%</strong>) cùng kịch bản E2E chạy qua <span class="mono">70</span> ngày dữ liệu giả lập.
               </li>
               <li data-vi="Giả lập lỗi mạng HTTP <span class='mono'>408/429/5xx</span> để kiểm thử cơ chế retry backoff, lọc ngoại lai cảm biến và tự khôi phục DB hỏng (<span class='mono'>PRAGMA quick_check</span>)."
                   data-en="Simulated HTTP <span class='mono'>408/429/5xx</span> network errors to verify retry backoff, sensor outlier filtering, and corrupt DB recovery (<span class='mono'>PRAGMA quick_check</span>).">
@@ -1316,9 +1336,9 @@
         <div class="mini-card">
           <div>
             <h4>discord-multipurpose-bot</h4>
-            <p data-vi="Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; rate-limit."
-               data-en="Modular Python Discord bot with SQLite transactions, desktop panel, X-API-Key FastAPI endpoint, and Pytest CI suite.">
-              Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng FastAPI bảo vệ bằng X-API-Key, tích hợp bộ test Pytest CI kiểm thử giao dịch &amp; rate-limit.
+            <p data-vi="Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng aiohttp bảo vệ bằng X-API-Key, tích hợp 5 bài test Pytest CI kiểm thử xác thực API &amp; lọc link lừa đảo."
+               data-en="Modular Python Discord bot with SQLite transactions, desktop panel, X-API-Key aiohttp endpoint, and a 5-case Pytest CI suite.">
+              Bot Discord Python + SQLite kèm bảng điều khiển Desktop và cổng aiohttp bảo vệ bằng X-API-Key, tích hợp 5 bài test Pytest CI kiểm thử xác thực API &amp; lọc link lừa đảo.
             </p>
           </div>
           <a class="mini-link" href="https://github.com/duynguyen1012/discord-multipurpose-bot" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
@@ -1340,7 +1360,7 @@
       <div class="cert-grid">
         <!-- 1. GOOGLE AI PRO -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-pro.jpg', 'Google AI Professional Certificate (8 Courses) — Duy Duc Nguyen')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-pro.jpg', 'Chứng chỉ Google AI Professional Certificate (8 khóa học) — Duy Duc Nguyen', 'Google AI Professional Certificate (8 Courses) — Duy Duc Nguyen')">
             <img src="assets/cert-google-ai-pro.jpg" alt="Google AI Professional Certificate" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1368,7 +1388,7 @@
 
         <!-- 2. GOOGLE AI ESSENTIALS -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-essentials.jpg', 'Google AI Essentials (5 Courses) — Duy Duc Nguyen')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-ai-essentials.jpg', 'Chứng chỉ Google AI Essentials (5 khóa học) — Duy Duc Nguyen', 'Google AI Essentials (5 Courses) — Duy Duc Nguyen')">
             <img src="assets/cert-google-ai-essentials.jpg" alt="Google AI Essentials" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1396,7 +1416,7 @@
 
         <!-- 3. GOOGLE AGILE ESSENTIALS -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-agile.jpg', 'Google Agile Essentials Specialization (3 Courses) — Duy Duc Nguyen')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-google-agile.jpg', 'Chứng chỉ Google Agile Essentials Specialization (3 khóa học) — Duy Duc Nguyen', 'Google Agile Essentials Specialization (3 Courses) — Duy Duc Nguyen')">
             <img src="assets/cert-google-agile.jpg" alt="Google Agile Essentials Specialization" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1424,7 +1444,7 @@
 
         <!-- 4. JIRA AUTOMATION -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-automation.jpg', 'Automate tasks and processes with Jira — Duy Duc Nguyen')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-automation.jpg', 'Chứng chỉ Automate tasks and processes with Jira — Duy Duc Nguyen', 'Automate tasks and processes with Jira — Duy Duc Nguyen')">
             <img src="assets/cert-jira-automation.jpg" alt="Automate tasks and processes with Jira" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1452,7 +1472,7 @@
 
         <!-- 5. JIRA ROADMAPS -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-roadmaps.jpg', 'How to use roadmaps in Jira — Duy Duc Nguyen')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-jira-roadmaps.jpg', 'Chứng chỉ How to use roadmaps in Jira — Duy Duc Nguyen', 'How to use roadmaps in Jira — Duy Duc Nguyen')">
             <img src="assets/cert-jira-roadmaps.jpg" alt="How to use roadmaps in Jira" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1480,7 +1500,7 @@
 
         <!-- 6. TOEIC 510 -->
         <article class="cert-card">
-          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Official Score Certificate (510/990) — Nguyen Duc Duy')">
+          <div class="cert-img-wrap" onclick="openLightbox('assets/cert-toeic-510.jpg', 'Phiếu điểm TOEIC Listening &amp; Reading (510/990) — Nguyễn Đức Duy', 'ETS TOEIC Official Score Certificate (510/990) — Nguyen Duc Duy')">
             <img src="assets/cert-toeic-510.jpg" alt="ETS TOEIC Official Score Certificate 510" loading="lazy" />
             <span class="cert-zoom-btn" data-vi="Phóng to" data-en="Zoom">Phóng to</span>
           </div>
@@ -1499,7 +1519,7 @@
             </div>
             <div class="cert-foot">
               <span class="cert-id">ID: 001206010048</span>
-              <button type="button" class="verify-btn" onclick="openLightbox('assets/cert-toeic-510.jpg', 'ETS TOEIC Official Score Certificate (510/990)')">
+              <button type="button" class="verify-btn" onclick="openLightbox('assets/cert-toeic-510.jpg', 'Phiếu điểm TOEIC Listening &amp; Reading (510/990) — Nguyễn Đức Duy', 'ETS TOEIC Official Score Certificate (510/990) — Nguyen Duc Duy')">
                 <span data-vi="Xem ảnh gốc" data-en="View Scan">Xem ảnh gốc</span>
               </button>
             </div>
@@ -1573,7 +1593,7 @@
         <a href="tel:0366104176">0366 104 176</a>
         <a href="mailto:duyndpht@gmail.com">duyndpht@gmail.com</a>
         <a href="https://github.com/duynguyen1012" target="_blank" rel="noopener">github.com/duynguyen1012</a>
-        <a href="https://linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">linkedin.com/in/ducduynguyen1012</a>
+        <a href="https://www.linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">linkedin.com/in/ducduynguyen1012</a>
       </div>
       <div class="footer-meta">
         Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · CMC University IT (2024–2027)
@@ -1582,15 +1602,17 @@
   </footer>
 
   <!-- LIGHTBOX -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-cap" onclick="closeLightbox(event)">
     <div class="lightbox-inner">
-      <button type="button" class="lightbox-close" onclick="closeLightbox(event)">✕ Đóng</button>
+      <button type="button" class="lightbox-close" data-vi="✕ Đóng" data-en="✕ Close" onclick="closeLightbox(event)">✕ Đóng</button>
       <img id="lightbox-img" src="" alt="Preview" />
       <div class="lightbox-cap" id="lightbox-cap"></div>
     </div>
   </div>
 
   <script>
+    let currentLightboxCap = { vi: '', en: '' };
+
     function setLang(lang) {
       document.documentElement.lang = lang;
       document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
@@ -1598,6 +1620,9 @@
       document.querySelectorAll('[data-vi][data-en]').forEach(el => {
         el.innerHTML = el.getAttribute('data-' + lang);
       });
+      if (document.getElementById('lightbox').classList.contains('open')) {
+        document.getElementById('lightbox-cap').textContent = currentLightboxCap[lang] || currentLightboxCap.vi || '';
+      }
       try { localStorage.setItem('ndd_portfolio_lang', lang); } catch (e) {}
     }
 
@@ -1641,21 +1666,43 @@
       track.scrollTo({ left: idx * slideWidth, behavior: 'smooth' });
     }
 
-    function openLightbox(src, caption) {
+    function openLightbox(src, viCaption, enCaption) {
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+      currentLightboxCap = { vi: viCaption || '', en: enCaption || viCaption || '' };
       document.getElementById('lightbox-img').src = src;
-      document.getElementById('lightbox-cap').textContent = caption || '';
+      document.getElementById('lightbox-cap').textContent = currentLightboxCap[lang];
       document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function hideLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
     }
 
     function closeLightbox(e) {
       if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
-        document.getElementById('lightbox').classList.remove('open');
+        hideLightbox();
       }
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+      if (e.key === 'Escape') hideLightbox();
     });
+
+    (function initNavHighlight() {
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+      if (!('IntersectionObserver' in window) || !sections.length) return;
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+          }
+        });
+      }, { rootMargin: '-25% 0px -60% 0px' });
+      sections.forEach(sec => observer.observe(sec));
+    })();
 
     (function initLang() {
       const params = new URLSearchParams(window.location.search);
