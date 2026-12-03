@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nguyễn Đức Duy — QA/Tester &amp; Business Analyst Portfolio</title>
-  <meta name="description" content="Hồ sơ dự án, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực của Nguyễn Đức Duy — Thực tập sinh QA/Tester & Business Analyst." />
+  <title>Nguyễn Đức Duy — Portfolio QA/Tester &amp; Business Analyst</title>
+  <meta name="description" content="Hồ sơ dự án thực tế, tài liệu đặc tả (SRS/RTM), báo cáo kiểm thử và chứng chỉ xác thực của Nguyễn Đức Duy — Thực tập sinh QA/Tester & Business Analyst." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duynguyen1012.github.io/duynguyen1012/" />
+  <meta property="og:title" content="Nguyễn Đức Duy — QA/Tester &amp; Business Analyst Portfolio" />
+  <meta property="og:description" content="Bản chạy thử dự án, tài liệu SRS/ERD/RTM, báo cáo kiểm thử CI (Playwright/Pytest) và chứng chỉ xác thực tương ứng với CV." />
+  <meta property="og:image" content="https://duynguyen1012.github.io/duynguyen1012/assets/avatar.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
   <meta property="og:title" content="Nguyễn Đức Duy — QA/Tester & Business Analyst Portfolio" />
   <meta property="og:description" content="CV song ngữ, 2 dự án web/data live kèm bộ test Playwright E2E, Pytest CI (91–99.5% coverage), đặc tả SRS/ERD/RTM và 6 chứng chỉ quốc tế." />
   <meta property="og:type" content="website" />
@@ -584,15 +590,17 @@
       color: var(--ink);
       margin-bottom: 8px;
       display: flex;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 6px;
+      gap: 8px;
     }
 
     .pillar-box h4 a {
       font-size: 0.74rem;
       color: var(--cobalt);
       font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .pillar-box ul {
@@ -1595,8 +1603,10 @@
         <a href="https://github.com/duynguyen1012" target="_blank" rel="noopener">github.com/duynguyen1012</a>
         <a href="https://www.linkedin.com/in/ducduynguyen1012" target="_blank" rel="noopener">linkedin.com/in/ducduynguyen1012</a>
       </div>
-      <div class="footer-meta">
-        Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · CMC University IT (2024–2027)
+      <div class="footer-meta"
+           data-vi="Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · ĐH CMC — Ngành CNTT (2024–2027)"
+           data-en="Nguyen Duc Duy · Nghia Tan, Cau Giay, Hanoi · CMC University — IT (2024–2027)">
+        Nguyễn Đức Duy · Nghĩa Tân, Cầu Giấy, Hà Nội · ĐH CMC — Ngành CNTT (2024–2027)
       </div>
     </div>
   </footer>
@@ -1615,6 +1625,9 @@
 
     function setLang(lang) {
       document.documentElement.lang = lang;
+      document.title = lang === 'en'
+        ? 'Nguyen Duc Duy — QA/Tester & Business Analyst Portfolio'
+        : 'Nguyễn Đức Duy — Portfolio QA/Tester & Business Analyst';
       document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.querySelectorAll('[data-vi][data-en]').forEach(el => {
