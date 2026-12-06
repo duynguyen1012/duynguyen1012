@@ -1,43 +1,42 @@
-# Hi, I'm Nguyen Duc Duy
+<div align="center">
 
-IT student in Vietnam focusing on **Software Testing / QA (Manual & Automation)** and **IT Business Analysis**.
+# Nguyen Duc Duy
 
-I like turning vague feature ideas into clear requirements, digging into boundary cases before they become bugs, and writing automated checks that catch regressions early. Most of the projects pinned below started as simple apps or scripts that I rebuilt, documented properly, and covered with automated CI tests.
+**Software Engineering & QA Intern** | Python (FastAPI), JavaScript, Java, SQL, Playwright & Pytest CI · **CMC University** (`2024–2027`)
 
-- **Portfolio & Bilingual CV Website:** [duynguyen1012.github.io/duynguyen1012](https://duynguyen1012.github.io/duynguyen1012/)
-- **Contact:** [duyndpht@gmail.com](mailto:duyndpht@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ducduynguyen1012)
+[![Portfolio & CV](https://img.shields.io/badge/🌐_Portfolio_%26_CV-duynguyen1012.github.io-2563EB?style=for-the-badge)](https://duynguyen1012.github.io/duynguyen1012/)
+[![Playwright E2E](https://img.shields.io/badge/Playwright_E2E-12%2F12_PASS-2ea043?style=for-the-badge&logo=playwright&logoColor=white)](https://github.com/duynguyen1012/vietnam-travel-planner)
+[![Pytest Suite](https://img.shields.io/badge/Pytest_CI-29%2F29_PASS_%7C_91%25_Cov-0ea5e9?style=for-the-badge&logo=pytest&logoColor=white)](https://github.com/duynguyen1012/biometric-etl)
+[![Node Coverage](https://img.shields.io/badge/Node_Test-99.43%25_Coverage-059669?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/tests/plannerCore.test.mjs)
+[![Secret Guard](https://img.shields.io/badge/CI_Secret_Guard-0_Leaks-7C3AED?style=for-the-badge)](https://github.com/duynguyen1012/biometric-etl/blob/main/.github/workflows/ci.yml)
 
----
+**Contact:** [duyndpht@gmail.com](mailto:duyndpht@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ducduynguyen1012) · [Live Portfolio & Certs](https://duynguyen1012.github.io/duynguyen1012/)
 
-### What I Focus On
-
-**1. Software Testing & QA (Primary Goal)**
-- Designing test cases using Equivalence Partitioning, Boundary Value Analysis, Decision Tables, and State Transitions.
-- Checking common failure paths and security edge cases (stored DOM XSS, Excel CSV formula injection, malformed JSON/API inputs, empty/error UI states).
-- Writing automated tests with **Playwright** (Chromium E2E), **Pytest** (API & data pipeline tests with `>= 90%` coverage gates), Node's built-in test runner, and GitHub Actions CI, plus logging defects with clear steps to reproduce and root cause notes.
-
-**2. IT Business Analysis (Secondary Goal)**
-- Writing readable **SRS** specs, **User Stories** with Gherkin (`Given / When / Then`) acceptance criteria, and `As-Is` -> `To-Be` workflow notes.
-- Modeling systems with **Mermaid** (`ERD`, `Sequence`, `State`, `Flowchart`), defining explicit REST/SQLite/JSON data contracts, and maintaining traceability matrices (`RTM`).
+</div>
 
 ---
 
-### Selected Projects
+### Engineering, Security & QA Focus
 
-| Project | What It Does | Testing & BA Work Included | Links |
+- **Backend, Web & AI-Driven Systems:** Building **Python (FastAPI, Pydantic v2)** ETL pipelines backed by **SQLite WAL** (`UPSERT` idempotency, `readonly=True` concurrency), **FastMCP Servers** for AI assistants, modular **JavaScript ESM** Offline **PWAs**, **React Native (Expo)** mobile apps, and **C# (.NET MVC)** services.
+- **Automated Quality & Security Assurance:** Enforcing `>= 90%` CI coverage gates via **Pytest**, **Playwright Chromium E2E** (desktop & `390px` mobile), and **Node Test Runner** with verified defenses against **Stored DOM XSS**, **CSV Formula Injection**, tampered JSON/URL payloads, **PII/API Key leaks**, **HTTP `408/429/5xx` retry backoff**, and **SQLite corruption (`PRAGMA quick_check`)**.
+
+---
+
+### Flagship & Practice Repositories
+
+| Project | Engineering & Architecture | Verified Security & QA Proof | Quick Links |
 | :--- | :--- | :--- | :--- |
-| **biometric-etl** | Python ETL pipeline syncing smartwatch sleep, resting heart rate, and workouts into SQLite, served via a FastAPI dashboard and an MCP server. | • 29 Pytest tests (91% coverage, >=90% CI gate), sensor outlier filtering, SQLite WAL self-healing checks<br/>• Full SRS, SQLite ERD, API sequence diagram & RTM | [Repo](https://github.com/duynguyen1012/biometric-etl) · [Live Demo](https://duynguyen1012.github.io/biometric-etl/) · [SRS & QA](https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md) |
-| **vietnam-travel-planner** | Travel planner web app (PWA) with a Leaflet map, Open-Meteo weather, multi-currency switcher (`VND..KRW`), and Splitwise-style group expense settlement. | • 24 unit/static tests (99.43% line cov) + 12 Playwright Chromium E2E tests + 22 in-browser checks + 8 Jira-style Bug Reports<br/>• `As-Is -> To-Be` BA SRS (`BR-01..19`, Gherkin, RTM) | [Repo](https://github.com/duynguyen1012/vietnam-travel-planner) · [Live App](https://duynguyen1012.github.io/vietnam-travel-planner/) · [QA Hub](https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html) · [Bugs](https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md) |
-| **food-manager-app** | React Native + SQLite inventory app designed to keep working offline (`SYNCED` / `PENDING` queue) and reconcile cleanly on reconnect. | • Sync state-machine checks, reconnect deduplication, stock boundary rules (`Min <= Max`), foreign-key guards | [Repo](https://github.com/duynguyen1012/food-manager-app) |
-| **course-manager-app** | React Native course & media catalog backed by a `Categories -> Courses` REST API. | • API contract & foreign-key CI checks plus `Loading / Empty / Error` UI state coverage | [Repo](https://github.com/duynguyen1012/course-manager-app) |
-| **discord-multipurpose-bot** | Modular Discord bot paired with a desktop panel and a protected `aiohttp` status endpoint. | • Pytest CI suite (`5` checks) and documented test cases covering `X-API-Key` auth boundaries, malformed JSON (`400`), SQLite XP state & scam regex | [Repo](https://github.com/duynguyen1012/discord-multipurpose-bot) · [Test Cases](https://github.com/duynguyen1012/discord-multipurpose-bot/blob/main/docs/test_cases.md) |
+| **[biometric-etl](https://github.com/duynguyen1012/biometric-etl)**<br/>*Python Backend / System Engineer & QA Automation* | ETL pipeline syncing wearable sleep, RHR & workouts via REST API into a **4-table SQLite WAL** warehouse (`UPSERT`), serving a **FastAPI + Chart.js** dashboard, **OpenAPI docs**, **GHCR Docker image**, and **FastMCP Server** (`5` tools, `2` resources, `2` prompts). | • **29/29 Pytest PASS** (**`91%` coverage**, `--cov-fail-under=90`) + `0` Ruff warnings<br/>• CI Secret/PII leak guard, `athlete_id` URL redaction, HTTP `408/429/5xx` backoff, `PRAGMA quick_check` recovery & 70d mock E2E | [Live Dashboard](https://duynguyen1012.github.io/biometric-etl/) · [OpenAPI Docs](https://duynguyen1012.github.io/biometric-etl/api.html) · [ERD & QA Spec](https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md) · [Tests](https://github.com/duynguyen1012/biometric-etl/tree/main/tests) |
+| **[vietnam-travel-planner](https://github.com/duynguyen1012/vietnam-travel-planner)**<br/>*Web Developer & QA Automation Engineer* | Offline **PWA** across 6 destinations (`36` landmarks) with **Leaflet** Haversine distance routing (`km`), **Open-Meteo** live weather, 5-currency conversion (`VND–KRW`), `<60m` conflict alerts & zero-drift **Splitwise** settlement. | • **24/24 Unit/Static PASS** (**`99.43%` line / `98.41%` func**) + **12/12 Playwright E2E PASS**<br/>• Stored DOM XSS & CSV Formula Injection tests, `22/22` browser QA Runner, **8 Jira Bug Reports (RCA)** & SRS/RTM (`US-01..07`, `BR-01..19`) | [Live Web](https://duynguyen1012.github.io/vietnam-travel-planner/) · [QA Runner](https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html) · [8 Bug Reports](https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/QA_TEST_PLAN_AND_BUG_REPORTS.md) · [SRS](https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md) |
+| **[food-manager-app](https://github.com/duynguyen1012/food-manager-app)** *(React Native Expo · SQLite)* | Offline-first inventory & menu app queueing mutations (`SYNCED / PENDING_*`) and reconciling on reconnect. | • Reconnect ID deduplication, stock boundary rules (`Min Price <= Max Price`), foreign-key delete guards & CI typecheck | [GitHub Repo](https://github.com/duynguyen1012/food-manager-app) |
+| **[course-manager-app](https://github.com/duynguyen1012/course-manager-app)** *(React Native Expo · REST API)* | Mobile course catalog connected to a `categories -> courses` REST API with MP4 trailer playback. | • **3/3 Node unit tests PASS** on price/duration bounds & `1:N` foreign-key delete guard + `Loading / Empty / Error` UI states | [GitHub Repo](https://github.com/duynguyen1012/course-manager-app) |
+| **[discord-multipurpose-bot](https://github.com/duynguyen1012/discord-multipurpose-bot)** *(Python · SQLite · aiohttp)* | Modular Discord bot with CustomTkinter control panel and `X-API-Key` protected HTTP telemetry endpoint. | • Pytest CI suite (`5` checks) covering `401/403/400` API auth & malformed JSON boundaries, SQLite XP writes & anti-scam regex | [GitHub Repo](https://github.com/duynguyen1012/discord-multipurpose-bot) · [Test Cases](https://github.com/duynguyen1012/discord-multipurpose-bot/blob/main/docs/test_cases.md) |
 
 ---
 
-### Tools & Tech Stack
+### Core Stack
 
-- **QA & Testing:** Manual Test Case Design (`EP`, `BVA`, `Decision Table`, `State Transition`), Defect Reporting & RCA, **Playwright**, **Pytest**, **Node Test**, SQL / API Verification, GitHub Actions CI
-- **BA & Modeling:** SRS / BRD, Gherkin (`Given / When / Then`), **Mermaid** (`ERD`, `Sequence`, `Flowchart`, `State`), Data Contracts, Traceability Matrix (`RTM`)
-- **Development:** `Python`, `SQL (SQLite)`, `JavaScript / TypeScript`, `HTML / CSS`, `FastAPI`, `Chart.js`, `Leaflet`, `Git`
-
-Live pages to try in the browser: [CV & Portfolio Hub](https://duynguyen1012.github.io/duynguyen1012/) · [Biometric Dashboard](https://duynguyen1012.github.io/biometric-etl/) · [Vietnam Travel Planner](https://duynguyen1012.github.io/vietnam-travel-planner/) · [Live QA Runner](https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html)
+- **Languages & Frameworks:** `Python (FastAPI, Pydantic v2)`, `JavaScript (ESM)`, `Java`, `React Native (Expo)`, `C# (.NET MVC)`, `HTML5 / CSS3`, `SQL (SQLite WAL, SQL Server)`
+- **Testing & AppSec:** `Playwright E2E`, `Pytest`, `Node Test Runner`, `Postman`, `ISTQB (EP, BVA, Decision Table)`, `DOM XSS & CSV Injection Defense`, `CI Secret/PII Guard`, `Jira Bug Reports & RCA`
+- **Systems, DevOps & AI:** `FastMCP Server`, `Git / GitHub Actions CI`, `Docker`, `Linux (Ubuntu)`, `SRS / Gherkin / Mermaid (ERD, Sequence) / RTM`
