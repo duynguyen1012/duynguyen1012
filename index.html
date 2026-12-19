@@ -1320,9 +1320,9 @@
         </div>
 
         <p class="proj-summary"
-           data-vi="Ứng dụng Python chạy định kỳ gọi REST API đồng bộ dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện từ đồng hồ thông minh về cơ sở dữ liệu SQLite (4 bảng liên kết), lọc bỏ các giá trị cảm biến đo nhiễu, hiển thị biểu đồ tổng quan qua FastAPI + Chart.js, kèm tài liệu API tương tác (Swagger) và cổng truy vấn JSON kết nối công cụ AI."
-           data-en="Scheduled Python application calling wearable REST APIs to sync sleep, resting heart rate, and workout logs into a 4-table SQLite database, filtering noisy sensor values, serving a FastAPI + Chart.js dashboard, interactive Swagger API docs, and a JSON query interface for AI tools.">
-          Ứng dụng Python chạy định kỳ gọi REST API đồng bộ dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện từ đồng hồ thông minh về cơ sở dữ liệu SQLite (4 bảng liên kết), lọc bỏ các giá trị cảm biến đo nhiễu, hiển thị biểu đồ tổng quan qua FastAPI + Chart.js, kèm tài liệu API tương tác (Swagger) và cổng truy vấn JSON kết nối công cụ AI.
+           data-vi="Ứng dụng Python chạy định kỳ gọi REST API đồng bộ dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện từ đồng hồ thông minh về cơ sở dữ liệu SQLite (4 bảng liên kết), tính đường nền 30 ngày kháng nhiễu cảm biến, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ, hiển thị biểu đồ qua FastAPI + Chart.js kèm API cảnh báo bất thường (Swagger) và cổng truy vấn JSON kết nối công cụ AI."
+           data-en="Scheduled Python application calling wearable REST APIs to sync sleep, resting heart rate, and workout logs into a 4-table SQLite database, computing outlier-resistant 30-day baselines, flagging wrong watch modes or overlapping duplicate workouts, and serving a FastAPI + Chart.js dashboard, anomaly &amp; KPI Swagger docs, and a JSON query interface for AI tools.">
+          Ứng dụng Python chạy định kỳ gọi REST API đồng bộ dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện từ đồng hồ thông minh về cơ sở dữ liệu SQLite (4 bảng liên kết), tính đường nền 30 ngày kháng nhiễu cảm biến, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ, hiển thị biểu đồ qua FastAPI + Chart.js kèm API cảnh báo bất thường (Swagger) và cổng truy vấn JSON kết nối công cụ AI.
         </p>
 
         <div class="carousel-wrap">
@@ -1367,13 +1367,13 @@
                   data-en="Designed a <strong>4-table relational SQLite</strong> database, updating existing records by date/ID to <strong>prevent duplicate rows</strong> across repeated sync runs.">
                 Thiết kế cơ sở dữ liệu <strong>SQLite gồm 4 bảng liên kết</strong>, kiểm tra cập nhật bản ghi trùng ngày/mã buổi tập để <strong>tránh lưu lặp dữ liệu</strong> khi chạy đồng bộ nhiều lần.
               </li>
-              <li data-vi="Lập trình bước <strong>kiểm tra dữ liệu đầu vào</strong> và <strong>lọc bỏ các giá trị cảm biến đo nhiễu bất thường</strong> trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày."
-                  data-en="Implemented <strong>input data validation</strong> and <strong>noisy sensor value filtering</strong> before computing daily readiness scores and 60-day workload summaries.">
-                Lập trình bước <strong>kiểm tra dữ liệu đầu vào</strong> và <strong>lọc bỏ các giá trị cảm biến đo nhiễu bất thường</strong> trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày.
+              <li data-vi="Lập trình <strong>đường nền 30 ngày kháng nhiễu cảm biến</strong>, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày."
+                  data-en="Implemented <strong>outlier-resistant 30-day baselines</strong> and automated checks flagging wrong watch modes or overlapping duplicate workouts before scoring daily readiness.">
+                Lập trình <strong>đường nền 30 ngày kháng nhiễu cảm biến</strong>, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày.
               </li>
-              <li data-vi="Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, <strong>tài liệu API tương tác (Swagger)</strong>, đóng gói <strong>Docker</strong> và cổng truy vấn JSON kết nối công cụ AI có kiểm tra khóa truy cập."
-                  data-en="Built a <strong>FastAPI + Chart.js</strong> dashboard, <strong>interactive Swagger API docs</strong>, <strong>Docker</strong> packaging, and a token-authenticated JSON query endpoint for AI tools.">
-                Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, <strong>tài liệu API tương tác (Swagger)</strong>, đóng gói <strong>Docker</strong> và cổng truy vấn JSON kết nối công cụ AI có kiểm tra khóa truy cập.
+              <li data-vi="Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, API kiểm tra dữ liệu bất thường (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và cổng truy vấn JSON kết nối công cụ AI."
+                  data-en="Built a <strong>FastAPI + Chart.js</strong> dashboard, anomaly inspection API (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), <strong>Docker</strong> packaging, and a token-authenticated JSON query endpoint for AI tools.">
+                Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, API kiểm tra dữ liệu bất thường (<span class="mono">/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và cổng truy vấn JSON kết nối công cụ AI.
               </li>
             </ul>
           </div>
@@ -1407,7 +1407,7 @@
           <div>
             <div class="proj-badges">
               <span class="badge badge-tech">JavaScript · HTML5 / CSS3</span>
-              <span class="badge badge-tech">Leaflet · Open-Meteo API</span>
+              <span class="badge badge-tech">Leaflet · Open-Meteo · VietQR</span>
               <span class="badge badge-pass">Node Test · Playwright</span>
             </div>
             <h3 data-vi="2. Vietnam Travel &amp; Smart Budget Planner – Ứng dụng Web Lập Lịch trình &amp; Chia Tiền Nhóm"
@@ -1437,9 +1437,9 @@
         </div>
 
         <p class="proj-summary"
-           data-vi="Ứng dụng web hỗ trợ nhóm du lịch tra cứu 6 điểm đến (36 địa danh) và lập lịch trình chuyến đi (tự cảnh báo khi hai lịch hẹn sát nhau dưới 60 phút), xem bản đồ Leaflet và thời tiết Open-Meteo, quy đổi 5 ngoại tệ, chia tiền nhóm tối giản số lượt chuyển khoản không lệch tiền lẻ, lưu đệm để xem lại khi mất mạng và xuất bảng chi tiêu CSV/Excel an toàn."
-           data-en="Web application helping travel groups explore 6 destinations (36 landmarks) and build trip schedules (with &lt;60-minute overlap warnings), view Leaflet maps and Open-Meteo weather, convert 5 currencies, split group expenses cleanly with zero rounding drift, view cached plans offline, and export safe CSV/Excel sheets.">
-          Ứng dụng web hỗ trợ nhóm du lịch tra cứu 6 điểm đến (36 địa danh) và lập lịch trình chuyến đi (tự cảnh báo khi hai lịch hẹn sát nhau dưới 60 phút), xem bản đồ Leaflet và thời tiết Open-Meteo, quy đổi 5 ngoại tệ, chia tiền nhóm tối giản số lượt chuyển khoản không lệch tiền lẻ, lưu đệm để xem lại khi mất mạng và xuất bảng chi tiêu CSV/Excel an toàn.
+           data-vi="Ứng dụng web giải quyết các tình huống du lịch thực tế tại Việt Nam cho 6 điểm đến (36 địa danh): chia tiền chọn lọc theo đúng thành viên tham gia từng khoản chi kèm tạo mã chuyển khoản VietQR điền sẵn số tiền, ước tính phương tiện &amp; thời gian di chuyển liên tỉnh (Limousine, Cabin giường nằm, Máy bay/Tàu đảo), cảnh báo khung giờ địa phương (Cầu Rồng cuối tuần, Hội An lên đèn, nắng gắt giữa trưa) với nút tự động lùi giờ hợp lý, lưu đệm xem offline và xuất CSV/Excel an toàn."
+           data-en="Web application built around real-world group travel in Vietnam across 6 destinations (36 landmarks): selective per-participant expense splitting with instant pre-filled VietQR bank transfer codes, realistic intercity transit estimation (Limousine, Sleeper Bus, Flight/Ferry), local timing trap warnings (Dragon Bridge weekend schedule, Hoi An lantern hours, midday heat) with 1-click auto-reschedule, offline caching, and safe CSV/Excel export.">
+          Ứng dụng web giải quyết các tình huống du lịch thực tế tại Việt Nam cho 6 điểm đến (36 địa danh): chia tiền chọn lọc theo đúng thành viên tham gia từng khoản chi kèm tạo mã chuyển khoản VietQR điền sẵn số tiền, ước tính phương tiện &amp; thời gian di chuyển liên tỉnh (Limousine, Cabin giường nằm, Máy bay/Tàu đảo), cảnh báo khung giờ địa phương (Cầu Rồng cuối tuần, Hội An lên đèn, nắng gắt giữa trưa) với nút tự động lùi giờ hợp lý, lưu đệm xem offline và xuất CSV/Excel an toàn.
         </p>
 
         <!-- HORIZONTAL SCROLL-SNAP GALLERY -->
@@ -1481,13 +1481,13 @@
               <a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md" target="_blank" rel="noopener" data-vi="Mô tả tính năng ↗" data-en="Feature Docs ↗">Mô tả tính năng ↗</a>
             </h4>
             <ul>
-              <li data-vi="Tách mã nguồn <strong>JavaScript theo từng mô-đun chức năng</strong>; tích hợp bản đồ <strong>Leaflet</strong> tính quãng đường (km), API thời tiết <strong>Open-Meteo</strong> và Service Worker lưu đệm xem lại lịch trình khi mất mạng."
-                  data-en="Organized <strong>JavaScript into clean functional modules</strong>; integrated <strong>Leaflet</strong> route distance maps (km), live <strong>Open-Meteo</strong> weather APIs, and offline Service Worker caching.">
-                Tách mã nguồn <strong>JavaScript theo từng mô-đun chức năng</strong>; tích hợp bản đồ <strong>Leaflet</strong> tính quãng đường (km), API thời tiết <strong>Open-Meteo</strong> và Service Worker lưu đệm xem lại lịch trình khi mất mạng.
+              <li data-vi="Ước tính phương tiện &amp; thời gian di chuyển thực tế liên tỉnh tại Việt Nam, cảnh báo khung giờ địa phương (Cầu Rồng, phố đèn lồng Hội An, nắng trưa) kết hợp dự báo mưa <strong>Open-Meteo</strong> và hỗ trợ <strong>tự động lùi lịch 1 chạm</strong> khi hai chặng nối không kịp."
+                  data-en="Estimated realistic Vietnam intercity transit modes &amp; durations, flagged local timing traps (Dragon Bridge schedule, Hoi An lantern hours, midday heat) plus <strong>Open-Meteo</strong> rain risks, and added <strong>1-click auto-rescheduling</strong> for infeasible hops.">
+                Ước tính phương tiện &amp; thời gian di chuyển thực tế liên tỉnh tại Việt Nam, cảnh báo khung giờ địa phương (Cầu Rồng, phố đèn lồng Hội An, nắng trưa) kết hợp dự báo mưa <strong>Open-Meteo</strong> và hỗ trợ <strong>tự động lùi lịch 1 chạm</strong> khi hai chặng nối không kịp.
               </li>
-              <li data-vi="Cài đặt quy đổi 5 ngoại tệ (<span class='mono'>VND–KRW</span>), cảnh báo lịch hẹn sát nhau dưới <span class='mono'>60</span> phút và thuật toán chia tiền nhóm tối giản số lượt chuyển khoản, xử lý phần dư không lệch tiền lẻ."
-                  data-en="Implemented 5-currency conversion (<span class='mono'>VND–KRW</span>), &lt;<span class='mono'>60m</span> schedule overlap warnings, and group expense splitting that minimizes transfers with zero rounding drift.">
-                Cài đặt quy đổi 5 ngoại tệ (<span class="mono">VND–KRW</span>), cảnh báo lịch hẹn sát nhau dưới <span class="mono">60</span> phút và thuật toán chia tiền nhóm tối giản số lượt chuyển khoản, xử lý phần dư không lệch tiền lẻ.
+              <li data-vi="Chia tiền chọn lọc theo từng thành viên tham gia khoản chi (xử lý phần dư không lệch <span class='mono'>1đ</span>), quy đổi 5 ngoại tệ (<span class='mono'>VND–KRW</span>) và tạo ngay mã chuyển khoản ngân hàng <strong>VietQR</strong> điền sẵn số tiền + nội dung không dấu."
+                  data-en="Built selective per-participant expense splitting (zero <span class='mono'>1 VND</span> rounding drift), 5-currency conversion (<span class='mono'>VND–KRW</span>), and instant pre-filled <strong>VietQR</strong> bank transfer QR generation with sanitized memos.">
+                Chia tiền chọn lọc theo từng thành viên tham gia khoản chi (xử lý phần dư không lệch <span class="mono">1đ</span>), quy đổi 5 ngoại tệ (<span class="mono">VND–KRW</span>) và tạo ngay mã chuyển khoản ngân hàng <strong>VietQR</strong> điền sẵn số tiền + nội dung không dấu.
               </li>
               <li data-vi="Làm sạch ký tự đặc biệt ở các ô nhập dữ liệu trên web và chặn các ký tự mở đầu công thức nguy hiểm khi xuất bảng chi tiêu ra file <strong>CSV / Excel</strong>."
                   data-en="Escaped special characters on web form inputs and guarded against unsafe leading formula characters when exporting <strong>CSV / Excel</strong> expense sheets.">
