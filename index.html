@@ -1076,6 +1076,20 @@
       }
     }
 
+    @media print {
+      .navbar, .scroll-progress, .back-to-top, .carousel-dots, .zoom-chip, .cert-zoom-btn, .lightbox, #btn-share-page {
+        display: none !important;
+      }
+      .hero {
+        background: #0F172A !important;
+        padding: 18px 0 !important;
+      }
+      .project-card, .cert-card, .skill-row-card {
+        break-inside: avoid;
+        box-shadow: none !important;
+      }
+    }
+
     /* ================= MOBILE 390px OPTIMIZATIONS ================= */
     @media (max-width: 900px) {
       .cert-grid {
@@ -1196,11 +1210,11 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-cobalt" href="assets/NguyenDucDuy_Intern_SE_QA_CV.pdf" target="_blank" rel="noopener">
+            <a class="btn btn-cobalt" href="assets/NguyenDucDuy_Application_Dev_Intern_CV.pdf" target="_blank" rel="noopener">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
               <span data-vi="Xem CV Tiếng Việt" data-en="Vietnamese CV (PDF)">Xem CV Tiếng Việt</span>
             </a>
-            <a class="btn btn-dark-ghost" href="assets/NguyenDucDuy_Intern_SE_QA_CV_EN.pdf" target="_blank" rel="noopener">
+            <a class="btn btn-dark-ghost" href="assets/NguyenDucDuy_Application_Dev_Intern_CV_EN.pdf" target="_blank" rel="noopener">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               <span data-vi="Xem CV Tiếng Anh" data-en="English CV (PDF)">Xem CV Tiếng Anh</span>
             </a>
@@ -1403,8 +1417,11 @@
             </div>
           </div>
           <div class="proj-links">
-            <a class="btn btn-cobalt" href="https://duynguyen1012.github.io/vietnam-travel-planner/" target="_blank" rel="noopener">
-              <span data-vi="Mở web chạy thật" data-en="Live Web App">Mở web chạy thật</span>
+            <a class="btn btn-cobalt" href="https://duynguyen1012.github.io/vietnam-travel-planner/planner.html" target="_blank" rel="noopener">
+              <span data-vi="Bảng Lập lịch &amp; Chia tiền" data-en="Trip &amp; Expense Planner">Bảng Lập lịch &amp; Chia tiền</span>
+            </a>
+            <a class="btn btn-light-outline" href="https://duynguyen1012.github.io/vietnam-travel-planner/" target="_blank" rel="noopener">
+              <span data-vi="Trang chủ Bản đồ" data-en="Destination Map">Trang chủ Bản đồ</span>
             </a>
             <a class="btn btn-light-outline" href="https://duynguyen1012.github.io/vietnam-travel-planner/qa-report.html" target="_blank" rel="noopener">
               <span data-vi="Trang chạy test" data-en="Browser Test Page">Trang chạy test</span>
