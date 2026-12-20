@@ -1363,17 +1363,17 @@
               <a href="https://github.com/duynguyen1012/biometric-etl/blob/main/docs/SYSTEM_SPEC_AND_QA_STRATEGY.md" target="_blank" rel="noopener" data-vi="Tài liệu Thiết kế ↗" data-en="Design Docs ↗">Tài liệu Thiết kế ↗</a>
             </h4>
             <ul>
-              <li data-vi="Thiết kế cơ sở dữ liệu <strong>SQLite gồm 4 bảng liên kết</strong>, kiểm tra cập nhật bản ghi trùng ngày/mã buổi tập để <strong>tránh lưu lặp dữ liệu</strong> khi chạy đồng bộ nhiều lần."
-                  data-en="Designed a <strong>4-table relational SQLite</strong> database, updating existing records by date/ID to <strong>prevent duplicate rows</strong> across repeated sync runs.">
-                Thiết kế cơ sở dữ liệu <strong>SQLite gồm 4 bảng liên kết</strong>, kiểm tra cập nhật bản ghi trùng ngày/mã buổi tập để <strong>tránh lưu lặp dữ liệu</strong> khi chạy đồng bộ nhiều lần.
+              <li data-vi="Ứng dụng Python chạy định kỳ tự động lấy dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện qua REST API về <strong>SQLite (4 bảng liên kết, tránh lưu trùng ngày)</strong> để theo dõi sức khỏe tập trung."
+                  data-en="Scheduled Python app syncing sleep, resting heart rate, and workout logs via REST API into a <strong>4-table SQLite database (avoiding duplicate dates)</strong> for centralized tracking.">
+                Ứng dụng Python chạy định kỳ tự động lấy dữ liệu giấc ngủ, nhịp tim lúc nghỉ và lịch sử tập luyện qua REST API về <strong>SQLite (4 bảng liên kết, tránh lưu trùng ngày)</strong> để theo dõi sức khỏe tập trung.
               </li>
-              <li data-vi="Tính <strong>mức tham chiếu 30 ngày để lọc nhiễu cảm biến</strong>, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày."
-                  data-en="Computed <strong>30-day reference baselines to filter sensor noise</strong> and flagged wrong watch modes or overlapping duplicate workouts before scoring daily readiness.">
-                Tính <strong>mức tham chiếu 30 ngày để lọc nhiễu cảm biến</strong>, tự phát hiện buổi tập chọn sai chế độ hoặc ghi trùng khung giờ trước khi tính điểm thể trạng hằng ngày và thống kê 60 ngày.
+              <li data-vi="Lọc nhiễu cảm biến theo <strong>mức tham chiếu 30 ngày</strong>, phát hiện buổi tập chọn sai chế độ hoặc ghi trùng giờ để tính điểm thể trạng và thống kê 60 ngày."
+                  data-en="Filtered sensor noise against a <strong>30-day reference baseline</strong> and flagged mislabeled or overlapping workouts to compute readiness scores and 60-day stats.">
+                Lọc nhiễu cảm biến theo <strong>mức tham chiếu 30 ngày</strong>, phát hiện buổi tập chọn sai chế độ hoặc ghi trùng giờ để tính điểm thể trạng và thống kê 60 ngày.
               </li>
-              <li data-vi="Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, API kiểm tra dữ liệu bất thường (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và API trả dữ liệu JSON phục vụ tích hợp."
-                  data-en="Built a <strong>FastAPI + Chart.js</strong> dashboard, anomaly inspection API (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), <strong>Docker</strong> packaging, and a token-authenticated JSON API for integration.">
-                Xây dựng trang biểu đồ <strong>FastAPI + Chart.js</strong>, API kiểm tra dữ liệu bất thường (<span class="mono">/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và API trả dữ liệu JSON phục vụ tích hợp.
+              <li data-vi="Hiển thị trên trang biểu đồ <strong>FastAPI + Chart.js</strong> kèm API cảnh báo bất thường (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và API JSON phục vụ tích hợp."
+                  data-en="Displayed on a <strong>FastAPI + Chart.js</strong> dashboard with anomaly-alert (<span class='mono'>/api/anomalies</span>, <strong>Swagger</strong>), <strong>Docker</strong> packaging, and JSON integration APIs.">
+                Hiển thị trên trang biểu đồ <strong>FastAPI + Chart.js</strong> kèm API cảnh báo bất thường (<span class="mono">/api/anomalies</span>, <strong>Swagger</strong>), đóng gói <strong>Docker</strong> và API JSON phục vụ tích hợp.
               </li>
             </ul>
           </div>
@@ -1392,9 +1392,9 @@
                   data-en="Handled <strong>automatic retries on temporary network errors</strong> and validated data integrity before saving and on startup.">
                 Xử lý <strong>tự động thử lại khi kết nối mạng tạm thời gián đoạn</strong> và kiểm tra lỗi dữ liệu trước khi lưu và khi khởi động ứng dụng.
               </li>
-              <li data-vi="Quản lý khóa bí mật qua biến môi trường, ẩn mã người dùng trong log và cấu hình <strong>GitHub Actions</strong> tự động kiểm tra ngăn đẩy nhầm khóa API cá nhân lên kho mã nguồn."
-                  data-en="Managed secrets via environment variables, masked user IDs in logs, and configured <strong>GitHub Actions</strong> checks to prevent accidental API key commits.">
-                Quản lý khóa bí mật qua biến môi trường, ẩn mã người dùng trong log và cấu hình <strong>GitHub Actions</strong> tự động kiểm tra ngăn đẩy nhầm khóa API cá nhân lên kho mã nguồn.
+              <li data-vi="Quản lý khóa bí mật qua biến môi trường, ẩn mã người dùng trong log và chạy kiểm tra trên <strong>GitHub Actions</strong> kèm bước chặn đẩy nhầm khóa API lên kho mã nguồn."
+                  data-en="Managed secrets via environment variables, masked user IDs in logs, and ran <strong>GitHub Actions</strong> checks with a guard blocking accidental API key commits.">
+                Quản lý khóa bí mật qua biến môi trường, ẩn mã người dùng trong log và chạy kiểm tra trên <strong>GitHub Actions</strong> kèm bước chặn đẩy nhầm khóa API lên kho mã nguồn.
               </li>
             </ul>
           </div>
@@ -1481,17 +1481,17 @@
               <a href="https://github.com/duynguyen1012/vietnam-travel-planner/blob/main/docs/BA_SRS_AND_USER_STORIES.md" target="_blank" rel="noopener" data-vi="Mô tả tính năng ↗" data-en="Feature Docs ↗">Mô tả tính năng ↗</a>
             </h4>
             <ul>
-              <li data-vi="Ước tính phương tiện &amp; thời gian di chuyển thực tế liên tỉnh tại Việt Nam, cảnh báo hoạt động xếp sai khung giờ (sự kiện cuối tuần, hoạt động buổi tối, giờ nắng gắt) kết hợp dự báo mưa <strong>Open-Meteo</strong> và hỗ trợ <strong>tự động lùi giờ 1 chạm</strong> khi hai chặng nối không đủ thời gian di chuyển."
-                  data-en="Estimated realistic Vietnam intercity transit modes &amp; durations, flagged poorly timed stops (weekend events, evening spots, midday heat) plus <strong>Open-Meteo</strong> rain risks, and added <strong>1-click auto-rescheduling</strong> for intercity hops lacking travel time.">
-                Ước tính phương tiện &amp; thời gian di chuyển thực tế liên tỉnh tại Việt Nam, cảnh báo hoạt động xếp sai khung giờ (sự kiện cuối tuần, hoạt động buổi tối, giờ nắng gắt) kết hợp dự báo mưa <strong>Open-Meteo</strong> và hỗ trợ <strong>tự động lùi giờ 1 chạm</strong> khi hai chặng nối không đủ thời gian di chuyển.
+              <li data-vi="Ước tính thời gian di chuyển liên tỉnh tại Việt Nam, cảnh báo hoạt động xếp sai khung giờ (cuối tuần, buổi tối, giờ nắng gắt) kết hợp dự báo mưa <strong>Open-Meteo</strong> và <strong>tự lùi giờ 1 chạm</strong> khi hai chặng nối không kịp."
+                  data-en="Estimated intercity transit times across Vietnam, warned on poorly timed stops (weekends, evenings, peak heat) plus <strong>Open-Meteo</strong> rain risks, and added <strong>1-click auto-shifting</strong> for unreachable hops.">
+                Ước tính thời gian di chuyển liên tỉnh tại Việt Nam, cảnh báo hoạt động xếp sai khung giờ (cuối tuần, buổi tối, giờ nắng gắt) kết hợp dự báo mưa <strong>Open-Meteo</strong> và <strong>tự lùi giờ 1 chạm</strong> khi hai chặng nối không kịp.
               </li>
-              <li data-vi="Chia tiền chọn lọc theo từng thành viên tham gia khoản chi, bù trừ tối giản số lượt chuyển khoản (không lệch tiền lẻ), quy đổi 5 ngoại tệ (<span class='mono'>VND–KRW</span>) và tạo ngay mã chuyển khoản ngân hàng <strong>VietQR</strong> điền sẵn số tiền + nội dung không dấu."
-                  data-en="Built selective per-participant expense splitting with the fewest bank transfers (zero rounding drift), 5-currency conversion (<span class='mono'>VND–KRW</span>), and instant pre-filled <strong>VietQR</strong> bank transfer QR generation with sanitized memos.">
-                Chia tiền chọn lọc theo từng thành viên tham gia khoản chi, bù trừ tối giản số lượt chuyển khoản (không lệch tiền lẻ), quy đổi 5 ngoại tệ (<span class="mono">VND–KRW</span>) và tạo ngay mã chuyển khoản ngân hàng <strong>VietQR</strong> điền sẵn số tiền + nội dung không dấu.
+              <li data-vi="Tích chọn thành viên cho từng khoản chi, tự bù trừ tối giản số lượt chuyển khoản (không lệch tiền lẻ), quy đổi 5 ngoại tệ (<span class='mono'>VND–KRW</span>) và tạo mã <strong>VietQR</strong> điền sẵn số tiền."
+                  data-en="Pick participants per expense, auto-settle with the fewest bank transfers (zero rounding drift), convert 5 currencies (<span class='mono'>VND–KRW</span>), and generate pre-filled <strong>VietQR</strong> codes.">
+                Tích chọn thành viên cho từng khoản chi, tự bù trừ tối giản số lượt chuyển khoản (không lệch tiền lẻ), quy đổi 5 ngoại tệ (<span class="mono">VND–KRW</span>) và tạo mã <strong>VietQR</strong> điền sẵn số tiền.
               </li>
-              <li data-vi="Làm sạch ký tự đặc biệt ở các ô nhập dữ liệu trên web và chặn các ký tự mở đầu công thức nguy hiểm khi xuất bảng chi tiêu ra file <strong>CSV / Excel</strong>."
-                  data-en="Escaped special characters on web form inputs and guarded against unsafe leading formula characters when exporting <strong>CSV / Excel</strong> expense sheets.">
-                Làm sạch ký tự đặc biệt ở các ô nhập dữ liệu trên web và chặn các ký tự mở đầu công thức nguy hiểm khi xuất bảng chi tiêu ra file <strong>CSV / Excel</strong>.
+              <li data-vi="Làm sạch ô nhập liệu trên web và chặn công thức nguy hiểm khi xuất bảng chi tiêu ra file <strong>CSV / Excel</strong>."
+                  data-en="Sanitized web form inputs and blocked unsafe formulas when exporting <strong>CSV / Excel</strong> expense sheets.">
+                Làm sạch ô nhập liệu trên web và chặn công thức nguy hiểm khi xuất bảng chi tiêu ra file <strong>CSV / Excel</strong>.
               </li>
             </ul>
           </div>
@@ -1506,9 +1506,9 @@
                   data-en="Wrote automated <strong>Node.js</strong> tests verifying budget calculations, currency math, JSON backup validation, and HTML page asset links.">
                 Viết kiểm thử tự động các hàm tính toán bằng <strong>Node.js</strong> cho chi phí, đổi ngoại tệ, kiểm tra dữ liệu JSON và rà soát liên kết tĩnh của các trang HTML.
               </li>
-              <li data-vi="Viết kịch bản kiểm thử giao diện tự động với <strong>Playwright</strong> kiểm tra luồng thêm/sửa/xóa lịch trình, hoàn tác, chia tiền nhóm và bố cục trên màn hình điện thoại."
-                  data-en="Built automated <strong>Playwright</strong> browser tests covering add/edit/delete flows, undo, group expense splitting, and mobile viewport responsiveness.">
-                Viết kịch bản kiểm thử giao diện tự động với <strong>Playwright</strong> kiểm tra luồng thêm/sửa/xóa lịch trình, hoàn tác, chia tiền nhóm và bố cục trên màn hình điện thoại.
+              <li data-vi="Viết kiểm thử luồng thao tác người dùng trên <strong>Playwright</strong> (lịch trình, hoàn tác, chia tiền nhóm, hiển thị di động) nhằm hạn chế sai lệch dữ liệu."
+                  data-en="Automated key user flows in <strong>Playwright</strong> (itinerary CRUD, undo, group splitting, mobile layout) to prevent data discrepancies.">
+                Viết kiểm thử luồng thao tác người dùng trên <strong>Playwright</strong> (lịch trình, hoàn tác, chia tiền nhóm, hiển thị di động) nhằm hạn chế sai lệch dữ liệu.
               </li>
               <li data-vi="Ghi nhận, tìm nguyên nhân và khắc phục các lỗi sai lệch dữ liệu phát hiện trong quá trình kiểm thử kèm bài test tự động để tránh lặp lại lỗi cũ."
                   data-en="Documented, debugged, and fixed data/UI bugs discovered during testing, adding regression checks so fixed issues do not recur.">
